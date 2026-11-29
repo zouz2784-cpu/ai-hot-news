@@ -2,16 +2,16 @@
   "models": [],
   "products": [
     {
-      "title": "Prosed AI 2.0 + MCP",
-      "summary": "\n            Your company's words, assembled into a book\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/prosed-turn-your-content-into-a-book",
+      "title": "RetainIQ",
+      "summary": "\n            Know which customers need attention, why & what to do next\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/retainiq-2",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Spark AI",
-      "summary": "\n            AI-native permitting & diligence services for data centers\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/spark-ai-7",
+      "title": "airoom",
+      "summary": "\n            An open-source control room for your Claude Code agents\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/airoom",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -23,21 +23,49 @@
       "time": "今日"
     },
     {
-      "title": "Transept AI",
-      "summary": "\n            Translate your book in your own voice and prove authorship \n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/transept-ai",
+      "title": "Spark AI",
+      "summary": "\n            AI-native permitting & diligence services for data centers\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/spark-ai-7",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Kagi Mail",
-      "summary": "\n            Private email that puts people who need you first\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/kagi",
+      "title": "Prosed AI 2.0 + MCP",
+      "summary": "\n            Your company's words, assembled into a book\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/prosed-turn-your-content-into-a-book",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "FCC approves SpaceX plan to put AI data centers in space",
       "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
@@ -79,57 +107,57 @@
       "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Todoist confirms 6% of customers’ details were stolen in data breach",
-      "summary": "Todoist said a hacker gained access to its production systems and stole customer data, including email IDs, password hashes, and account creation dates.",
-      "url": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai\nComments URL: https://news.ycombinator.com/item?id=50673521\nPoints: 97\n# Comments: 78",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out:https://trost.co/venndetta/Every puzzle comes from a published source (Pew, Gallup, CDC, ",
+      "url": "https://trost.co/venndetta/",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 01:32:56 +0000"
+      "time": "Sat, 28 Nov 2026 21:47:13 +0000"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "summary": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/\nComments URL: https://news.ycombinator.com/item?id=50672565\nPoints: 202\n# Comments: 67",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nComments URL: https://news.ycombinator.com/item?id=50681509\nPoints: 311\n# Comments: 193",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
-      "time": "Fri, 27 Nov 2026 23:06:29 +0000"
+      "time": "Sat, 28 Nov 2026 20:07:37 +0000"
     },
     {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "summary": "Article URL: https://sessiongraph.ai/\nComments URL: https://news.ycombinator.com/item?id=50671651\nPoints: 37\n# Comments: 17",
-      "url": "https://sessiongraph.ai/",
+      "title": "Language Modeling Is Compression [pdf]",
+      "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\nComments URL: https://news.ycombinator.com/item?id=50681474\nPoints: 78\n# Comments: 16",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
       "source": "Hacker News",
-      "time": "Fri, 27 Nov 2026 21:07:34 +0000"
+      "time": "Sat, 28 Nov 2026 20:03:12 +0000"
     },
     {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "summary": "Article URL: https://github.com/skeeto/prospero\nComments URL: https://news.ycombinator.com/item?id=50671275\nPoints: 44\n# Comments: 9",
-      "url": "https://github.com/skeeto/prospero",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "summary": "Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L",
+      "url": "https://pippin.chat",
       "source": "Hacker News",
-      "time": "Fri, 27 Nov 2026 20:23:14 +0000"
+      "time": "Sat, 28 Nov 2026 18:17:58 +0000"
     },
     {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "summary": "Article URL: https://neuralnetworksanddeeplearning.com/\nComments URL: https://news.ycombinator.com/item?id=50670757\nPoints: 437\n# Comments: 277",
-      "url": "https://neuralnetworksanddeeplearning.com/",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\nComments URL: https://news.ycombinator.com/item?id=50678901\nPoints: 695\n# Comments: 284",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "source": "Hacker News",
-      "time": "Fri, 27 Nov 2026 19:31:01 +0000"
+      "time": "Sat, 28 Nov 2026 15:55:54 +0000"
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI\nComments URL: https://news.ycombinator.com/item?id=50677861\nPoints: 111\n# Comments: 85",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "time": "Sat, 28 Nov 2026 14:09:39 +0000"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/\nComments URL: https://news.ycombinator.com/item?id=50676752\nPoints: 275\n# Comments: 89",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "time": "Sat, 28 Nov 2026 11:57:04 +0000"
     }
   ],
   "paper": [
