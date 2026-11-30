@@ -2,6 +2,27 @@
   "models": [],
   "products": [
     {
+      "title": "ContentIn for Agents",
+      "summary": "\n            Schedule LinkedIn posts from Claude or ChatGPT, free\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/contentin",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Aide",
+      "summary": "\n            Minimalist Activity Monitor for Mac\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/aide-4",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Munito AI",
+      "summary": "\n            EU inference API for open models, private by default\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "RetainIQ",
       "summary": "\n            Know which customers need attention, why & what to do next\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/retainiq-2",
@@ -39,9 +60,23 @@
   ],
   "biz": [
     {
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
       "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "source": "TechCrunch",
       "time": "今日"
     },
@@ -65,155 +100,106 @@
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-      "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out:https://trost.co/venndetta/Every puzzle comes from a published source (Pew, Gallup, CDC, ",
-      "url": "https://trost.co/venndetta/",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "summary": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 33\n# Comments: 3",
+      "url": "https://arxiv.org/abs/2611.33896",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 21:47:13 +0000"
+      "time": "Mon, 30 Nov 2026 01:08:47 +0000"
     },
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nComments URL: https://news.ycombinator.com/item?id=50681509\nPoints: 311\n# Comments: 193",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Rumours about AI lab cracking RSA-2048",
+      "summary": "Article URL: https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/\nComments URL: https://news.ycombinator.com/item?id=50693910\nPoints: 9\n# Comments: 3",
+      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 20:07:37 +0000"
+      "time": "Mon, 30 Nov 2026 00:04:36 +0000"
     },
     {
-      "title": "Language Modeling Is Compression [pdf]",
-      "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\nComments URL: https://news.ycombinator.com/item?id=50681474\nPoints: 78\n# Comments: 16",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome...\n\nComments URL: https://news.ycombinator.com/item?id=50693649\nPoints: 202\n# Comments: 93",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 20:03:12 +0000"
+      "time": "Sun, 29 Nov 2026 23:39:37 +0000"
     },
     {
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "summary": "Hi guys,Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.It's free, no account is needed and it's end-to-end encrypted.L",
-      "url": "https://pippin.chat",
+      "title": "Banned from Google?",
+      "summary": "Article URL: https://bannedfromgoogle.com/\nComments URL: https://news.ycombinator.com/item?id=50693315\nPoints: 340\n# Comments: 157",
+      "url": "https://bannedfromgoogle.com/",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 18:17:58 +0000"
+      "time": "Sun, 29 Nov 2026 23:02:27 +0000"
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063\nComments URL: https://news.ycombinator.com/item?id=50678901\nPoints: 695\n# Comments: 284",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864\nComments URL: https://news.ycombinator.com/item?id=50691466\nPoints: 291\n# Comments: 233",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 15:55:54 +0000"
+      "time": "Sun, 29 Nov 2026 19:54:02 +0000"
     },
     {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI\nComments URL: https://news.ycombinator.com/item?id=50677861\nPoints: 111\n# Comments: 85",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "title": "Why I can't sell you a €1 email inbox",
+      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\nComments URL: https://news.ycombinator.com/item?id=50690685\nPoints: 705\n# Comments: 328",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 14:09:39 +0000"
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/\nComments URL: https://news.ycombinator.com/item?id=50676752\nPoints: 275\n# Comments: 89",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "time": "Sat, 28 Nov 2026 11:57:04 +0000"
+      "time": "Sun, 29 Nov 2026 18:35:02 +0000"
     }
   ],
   "paper": [
     {
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity ",
-      "url": "http://arxiv.org/abs/2611.34942v1",
+      "title": "Latent Class Concept Bottleneck Models",
+      "summary": "Concept bottleneck models (CBMs) are interpretable image models that predict a target through a layer of human-understandable concepts. Because the prediction depends on the input only through these concepts, a user can correct mispredicted concepts at test time and thereby change the prediction. St",
+      "url": "http://arxiv.org/abs/2611.36090v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Tokenisation is not in APX",
-      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or un",
-      "url": "http://arxiv.org/abs/2611.34938v1",
+      "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
+      "summary": "Training-data backdoors make multivariate time-series forecasters produce attacker-chosen futures whenever the input contains a trigger, while preserving ordinary forecasting accuracy. Existing defences assume clean reference data, class labels, attack knowledge, or a trained model, none of which a ",
+      "url": "http://arxiv.org/abs/2611.36079v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and gene",
-      "url": "http://arxiv.org/abs/2611.34935v1",
+      "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+      "summary": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID",
+      "url": "http://arxiv.org/abs/2611.36077v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is",
-      "url": "http://arxiv.org/abs/2611.34934v1",
+      "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
+      "summary": "Maintaining manufacturing machines is costly and hard to schedule: operators must reserve a maintenance window, procure replacement parts, and decide which machine to service first. Data-driven remaining-useful-life (RUL) estimation predicts when a machine will fail and enables planning ahead, yet i",
+      "url": "http://arxiv.org/abs/2611.36076v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an ",
-      "url": "http://arxiv.org/abs/2611.34930v1",
+      "title": "Improved Regret in Adversarial MDPs via Model-Free Self-Normalized Policy Optimization",
+      "summary": "We study episodic adversarial Markov decision processes (AMDPs) with unknown transitions and bandit feedback. For tabular AMDPs with $S$ states, $A$ actions, horizon $H$ and $K$ episodes, a regret bound with the optimal $\\sqrt S$ dependence was obtained only very recently, by an algorithm that uses ",
+      "url": "http://arxiv.org/abs/2611.36067v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning T",
-      "url": "http://arxiv.org/abs/2611.34928v1",
+      "title": "pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series",
+      "summary": "Conformal prediction is used for its guarantee: if calibration and test data are exchangeable, a 90% split-conformal interval covers at least 90% of the time, for any model and any calibration size. That guarantee belongs to an exact procedure, and software loses it through small choices. We audited",
+      "url": "http://arxiv.org/abs/2611.36063v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Tr",
-      "url": "http://arxiv.org/abs/2611.34923v1",
+      "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
+      "summary": "Prompt optimization has recently been approached with increasingly specialized search procedures and evolutionary frameworks. In this work, we ask whether such complexity is necessary to achieve competitive performance. We introduce ReAPO (ReAct Agents for Prompt Optimization), a lightweight framewo",
+      "url": "http://arxiv.org/abs/2611.36061v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in ",
-      "url": "http://arxiv.org/abs/2611.34920v1",
+      "title": "CORE: Cayley-Parameterized Rotating Embeddings for Object Discovery",
+      "summary": "Inspired by the brain's use of neural synchrony for object binding, synchrony-based neural networks provide a promising framework for Object-Centric Learning (OCL). Recent architectures such as Rotating Features (RF) extend synchrony-based representations beyond 2D complex-valued activations by mode",
+      "url": "http://arxiv.org/abs/2611.36056v1",
       "source": "arXiv",
       "time": "今日"
     }
