@@ -2,197 +2,225 @@
   "models": [],
   "products": [
     {
+      "title": "Localhero.ai",
+      "summary": "\n            Make your app multilingual\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/localhero-ai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Tailwing",
+      "summary": "\n            The most private AI note-taker, free and on your Mac\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/tailwing",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "AssemblyAI now on SageMaker",
+      "summary": "\n            Real-time Speech-to-Text for voice agents, inside your VPC\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/assemblyai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "AdLab AI",
       "summary": "\n            The ad tracker you run from Claude or ChatGPT\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/adlab-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "VideoGen ChatGPT Plugin",
-      "summary": "\n            Generate and edit videos in ChatGPT; ChatGPT video generator\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/videogen",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Responsly AI",
-      "summary": "\n            AI that replies to your Google reviews for you\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/responsly-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "RELAI Agent Eval Loop",
-      "summary": "\n            Make your coding agent measurably better at your codebase\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Hexby.ai",
-      "summary": "\n            Design directly in your codebase with your agents & team\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/hexby-ai",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
     {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Google backtracks on controversial AI training policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
       "source": "TechCrunch",
       "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "summary": "Article URL: https://blog.cloudflare.com/open-clairic/\nComments URL: https://news.ycombinator.com/item?id=50710269\nPoints: 176\n# Comments: 39",
-      "url": "https://blog.cloudflare.com/open-clairic/",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "summary": "Article URL: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396\nComments URL: https://news.ycombinator.com/item?id=50731512\nPoints: 60\n# Comments: 38",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
       "source": "Hacker News",
-      "time": "Tue, 01 Dec 2026 03:08:58 +0000"
+      "time": "Wed, 02 Dec 2026 16:35:22 +0000"
     },
     {
-      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
-      "summary": "Article URL: https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html\nComments URL: https://news.ycombinator.com/item?id=50710127\nPoints: 55\n# Comments: 29",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "summary": "Article URL: https://www.msn.com/en-us/news/other/ar-AA2ixkub\nComments URL: https://news.ycombinator.com/item?id=50731275\nPoints: 31\n# Comments: 2",
+      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
       "source": "Hacker News",
-      "time": "Tue, 01 Dec 2026 02:45:29 +0000"
+      "time": "Wed, 02 Dec 2026 16:23:29 +0000"
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "Article URL: https://cirg.org/statements/1/\nComments URL: https://news.ycombinator.com/item?id=50707834\nPoints: 683\n# Comments: 340",
-      "url": "https://cirg.org/statements/1/",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "summary": "Article URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/\nComments URL: https://news.ycombinator.com/item?id=50731215\nPoints: 12\n# Comments: 1",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "source": "Hacker News",
-      "time": "Mon, 30 Nov 2026 22:55:32 +0000"
+      "time": "Wed, 02 Dec 2026 16:20:23 +0000"
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "Article URL: https://www.crowdgpt.net/\nComments URL: https://news.ycombinator.com/item?id=50705136\nPoints: 478\n# Comments: 187",
-      "url": "https://www.crowdgpt.net/",
+      "title": "AI 'Prepping' for the Medium Term",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping\nComments URL: https://news.ycombinator.com/item?id=50730923\nPoints: 84\n# Comments: 76",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
       "source": "Hacker News",
-      "time": "Mon, 30 Nov 2026 19:48:01 +0000"
+      "time": "Wed, 02 Dec 2026 16:04:33 +0000"
+    },
+    {
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "summary": "Article URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/\nComments URL: https://news.ycombinator.com/item?id=50730725\nPoints: 19\n# Comments: 2",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 15:51:19 +0000"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions\nComments URL: https://news.ycombinator.com/item?id=50729675\nPoints: 142\n# Comments: 121",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 14:48:05 +0000"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "summary": "Article URL: https://eugenrochko.com/robots\nComments URL: https://news.ycombinator.com/item?id=50729515\nPoints: 394\n# Comments: 545",
+      "url": "https://eugenrochko.com/robots",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 14:34:39 +0000"
+    },
+    {
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "summary": "Article URL: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244\nComments URL: https://news.ycombinator.com/item?id=50727977\nPoints: 0\n# Comments: 0",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 12:00:58 +0000"
+    },
+    {
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/\nComments URL: https://news.ycombinator.com/item?id=50727922\nPoints: 284\n# Comments: 237",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 11:52:13 +0000"
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/\nComments URL: https://news.ycombinator.com/item?id=50726701\nPoints: 486\n# Comments: 103",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 08:41:23 +0000"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\nComments URL: https://news.ycombinator.com/item?id=50724017\nPoints: 411\n# Comments: 185",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News",
+      "time": "Wed, 02 Dec 2026 01:56:11 +0000"
     }
   ],
   "paper": [
     {
-      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete",
-      "url": "http://arxiv.org/abs/2611.41910v1",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ",
+      "url": "http://arxiv.org/abs/2612.02456v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio",
-      "url": "http://arxiv.org/abs/2611.41908v1",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL met",
+      "url": "http://arxiv.org/abs/2612.02448v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions,",
-      "url": "http://arxiv.org/abs/2611.41906v1",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably",
+      "url": "http://arxiv.org/abs/2612.02446v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight conn",
-      "url": "http://arxiv.org/abs/2611.41901v1",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, ",
+      "url": "http://arxiv.org/abs/2612.02447v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
-      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used f",
-      "url": "http://arxiv.org/abs/2611.41894v1",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui",
+      "url": "http://arxiv.org/abs/2612.02442v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
-      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global opti",
-      "url": "http://arxiv.org/abs/2611.41893v1",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with har",
+      "url": "http://arxiv.org/abs/2612.02437v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "The Emergence of Action Spaces in Reinforcement Learning",
-      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent ",
-      "url": "http://arxiv.org/abs/2611.41888v1",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7",
+      "url": "http://arxiv.org/abs/2612.02436v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
-      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared mu",
-      "url": "http://arxiv.org/abs/2611.41887v1",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, conve",
+      "url": "http://arxiv.org/abs/2612.02431v1",
       "source": "arXiv",
       "time": "今日"
     }
