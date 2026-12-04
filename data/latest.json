@@ -2,16 +2,44 @@
   "models": [],
   "products": [
     {
-      "title": "Waku Agent",
-      "summary": "\n            Say it once on your phone, and every AI agent remembers\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/waku-one",
+      "title": "Otari by Mozilla AI",
+      "summary": "\n            Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "MAI Realtime 1",
-      "summary": "\n            Microsoft's first speech-to-speech model, from $0.01/min\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "title": "MAI Transcribe 2.5",
+      "summary": "\n            Speech-to-text for 65 languages at $0.10 per audio hour\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Dots for ChatGPT Plus",
+      "summary": "\n            Your always-on AI agent now available on ChatGPT Plus\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/dots-by-openai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "AI Mobile Testing",
+      "summary": "\n            QA agents test and verify your app before every release\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Google Search Console AI Insights",
+      "summary": "\n            Track your website's visibility in Google AI Search\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Trotta Mail",
+      "summary": "\n            Email for AI agents, screened before they read it\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/trotta",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -30,45 +58,59 @@
       "time": "今日"
     },
     {
+      "title": "MAI Realtime 1",
+      "summary": "\n            Microsoft's first speech-to-speech model, from $0.01/min\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Waku Agent",
+      "summary": "\n            Say it once on your phone, and every AI agent remembers\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/waku-one",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "Wiro AI",
       "summary": "\n            AI agents with their own computer do the work you outsource\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/wiro-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "pagent",
-      "summary": "\n            A/B tests without the work. Your AI Experiment Engineer\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/pagent",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Localhero.ai",
-      "summary": "\n            Make your app multilingual\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/localhero-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Tailwing",
-      "summary": "\n            The most private AI note-taker, free and on your Mac\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/tailwing",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Kai",
-      "summary": "\n            AI sticky notes: never make a mistake again\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/kai-9001",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
     {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
       "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "source": "TechCrunch",
       "time": "今日"
@@ -107,94 +149,130 @@
       "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
-      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-      "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
-      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/\nComments URL: https://news.ycombinator.com/item?id=50752383\nPoints: 53\n# Comments: 18",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/\nComments URL: https://news.ycombinator.com/item?id=50758542\nPoints: 39\n# Comments: 10",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 20:58:47 +0000"
+      "time": "Fri, 04 Dec 2026 09:34:13 +0000"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 185\n# Comments: 161",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "time": "Fri, 04 Dec 2026 07:24:44 +0000"
+    },
+    {
+      "title": "Plain Text Accounting",
+      "summary": "Article URL: https://plaintextaccounting.org/\nComments URL: https://news.ycombinator.com/item?id=50756452\nPoints: 27\n# Comments: 3",
+      "url": "https://plaintextaccounting.org/",
+      "source": "Hacker News",
+      "time": "Fri, 04 Dec 2026 04:29:23 +0000"
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble\nComments URL: https://news.ycombinator.com/item?id=50756365\nPoints: 236\n# Comments: 195",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "source": "Hacker News",
+      "time": "Fri, 04 Dec 2026 04:14:12 +0000"
+    },
+    {
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler\nComments URL: https://news.ycombinator.com/item?id=50755297\nPoints: 95\n# Comments: 40",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "source": "Hacker News",
+      "time": "Fri, 04 Dec 2026 01:49:01 +0000"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent determini",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "time": "Fri, 04 Dec 2026 00:55:48 +0000"
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "summary": "Article URL: https://github.com/NebuSec/ArtexPot\nComments URL: https://news.ycombinator.com/item?id=50752625\nPoints: 103\n# Comments: 26",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "source": "Hacker News",
+      "time": "Thu, 03 Dec 2026 21:20:34 +0000"
     },
     {
       "title": "Post-quantum key exchange in Tailscale v1.106",
-      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange\nComments URL: https://news.ycombinator.com/item?id=50750276\nPoints: 195\n# Comments: 31",
+      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange\nComments URL: https://news.ycombinator.com/item?id=50750276\nPoints: 446\n# Comments: 78",
       "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
       "time": "Thu, 03 Dec 2026 18:29:02 +0000"
     },
     {
       "title": "Prelude 9B open European model",
-      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 585\n# Comments: 142",
+      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 907\n# Comments: 233",
       "url": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "Hacker News",
       "time": "Thu, 03 Dec 2026 17:32:51 +0000"
-    },
-    {
-      "title": "Rex is now available to everyone",
-      "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone\nComments URL: https://news.ycombinator.com/item?id=50749139\nPoints: 456\n# Comments: 185",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 17:20:53 +0000"
-    },
-    {
-      "title": "How Far Behind Are Open-Weight Models?",
-      "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\nComments URL: https://news.ycombinator.com/item?id=50748168\nPoints: 393\n# Comments: 321",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 16:22:57 +0000"
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4\nComments URL: https://news.ycombinator.com/item?id=50747624\nPoints: 347\n# Comments: 118",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 15:52:34 +0000"
-    },
-    {
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "summary": "Article URL: https://www.grilled.media/feed-a-bee/\nComments URL: https://news.ycombinator.com/item?id=50746447\nPoints: 464\n# Comments: 145",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 14:43:06 +0000"
-    },
-    {
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "summary": "Article URL: https://github.com/giovantenne/nixorium\nComments URL: https://news.ycombinator.com/item?id=50746009\nPoints: 106\n# Comments: 38",
-      "url": "https://github.com/giovantenne/nixorium",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 14:15:12 +0000"
     }
   ],
-  "paper": [],
+  "paper": [
+    {
+      "title": "Agentic Geometric Perception",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "Learning to Learn Experiential Knowledge",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap",
+      "url": "http://arxiv.org/abs/2612.06311v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, ",
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain",
+      "url": "http://arxiv.org/abs/2612.06309v1",
+      "source": "arXiv",
+      "time": "今日"
+    },
+    {
+      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positiv",
+      "url": "http://arxiv.org/abs/2612.06305v1",
+      "source": "arXiv",
+      "time": "今日"
+    }
+  ],
   "tips": []
 }
