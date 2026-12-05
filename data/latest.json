@@ -2,13 +2,6 @@
   "models": [],
   "products": [
     {
-      "title": "Otari by Mozilla AI",
-      "summary": "\n            Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
       "title": "MAI Transcribe 2.5",
       "summary": "\n            Speech-to-text for 65 languages at $0.10 per audio hour\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/mai-image-2-3",
@@ -16,9 +9,9 @@
       "time": "今日"
     },
     {
-      "title": "Dots for ChatGPT Plus",
-      "summary": "\n            Your always-on AI agent now available on ChatGPT Plus\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/dots-by-openai",
+      "title": "Otari by Mozilla AI",
+      "summary": "\n            Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -44,23 +37,9 @@
       "time": "今日"
     },
     {
-      "title": "Rook for Agent Assurance",
-      "summary": "\n            Test your AI agents across workflows, tools and actions\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/lambdatest",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
       "title": "Chui: AI Meeting Notes",
       "summary": "\n            Meeting notes, plus scripts, live help and a voice keyboard\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "MAI Realtime 1",
-      "summary": "\n            Microsoft's first speech-to-speech model, from $0.01/min\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -77,12 +56,54 @@
       "url": "https://www.producthunt.com/products/wiro-ai",
       "source": "Product Hunt",
       "time": "今日"
+    },
+    {
+      "title": "MAI Realtime 1",
+      "summary": "\n            Microsoft's first speech-to-speech model, from $0.01/min\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "Product Hunt",
+      "time": "今日"
     }
   ],
   "biz": [
     {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "source": "TechCrunch",
       "time": "今日"
@@ -96,7 +117,7 @@
     },
     {
       "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "source": "TechCrunch",
       "time": "今日"
@@ -114,106 +135,57 @@
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/\nComments URL: https://news.ycombinator.com/item?id=50758542\nPoints: 39\n# Comments: 10",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 98\n# Comments: 35",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 09:34:13 +0000"
+      "time": "Sat, 05 Dec 2026 01:56:13 +0000"
     },
     {
-      "title": "Intellectual Debt After Generative AI",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 185\n# Comments: 161",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\nComments URL: https://news.ycombinator.com/item?id=50769076\nPoints: 94\n# Comments: 21",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 07:24:44 +0000"
+      "time": "Sat, 05 Dec 2026 01:08:51 +0000"
     },
     {
-      "title": "Plain Text Accounting",
-      "summary": "Article URL: https://plaintextaccounting.org/\nComments URL: https://news.ycombinator.com/item?id=50756452\nPoints: 27\n# Comments: 3",
-      "url": "https://plaintextaccounting.org/",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 296\n# Comments: 126",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 04:29:23 +0000"
+      "time": "Sat, 05 Dec 2026 00:32:42 +0000"
     },
     {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble\nComments URL: https://news.ycombinator.com/item?id=50756365\nPoints: 236\n# Comments: 195",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "summary": "https://archive.ph/vNsW4\n\nComments URL: https://news.ycombinator.com/item?id=50767519\nPoints: 110\n# Comments: 15",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 04:14:12 +0000"
+      "time": "Fri, 04 Dec 2026 22:01:24 +0000"
     },
     {
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler\nComments URL: https://news.ycombinator.com/item?id=50755297\nPoints: 95\n# Comments: 40",
-      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "summary": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 110\n# Comments: 41",
+      "url": "https://github.com/needlestack/lest-c64",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 01:49:01 +0000"
+      "time": "Fri, 04 Dec 2026 19:33:25 +0000"
     },
     {
-      "title": "I quit big tech to build with AI",
-      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent determini",
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 154\n# Comments: 72",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 00:55:48 +0000"
+      "time": "Fri, 04 Dec 2026 19:32:35 +0000"
     },
     {
-      "title": "Honeypots that hack the hacking agent back",
-      "summary": "Article URL: https://github.com/NebuSec/ArtexPot\nComments URL: https://news.ycombinator.com/item?id=50752625\nPoints: 103\n# Comments: 26",
-      "url": "https://github.com/NebuSec/ArtexPot",
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 324\n# Comments: 186",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 21:20:34 +0000"
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange\nComments URL: https://news.ycombinator.com/item?id=50750276\nPoints: 446\n# Comments: 78",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 18:29:02 +0000"
-    },
-    {
-      "title": "Prelude 9B open European model",
-      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement\nComments URL: https://news.ycombinator.com/item?id=50749376\nPoints: 907\n# Comments: 233",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "source": "Hacker News",
-      "time": "Thu, 03 Dec 2026 17:32:51 +0000"
+      "time": "Fri, 04 Dec 2026 18:03:19 +0000"
     }
   ],
   "paper": [
