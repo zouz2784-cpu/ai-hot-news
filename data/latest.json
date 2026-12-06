@@ -2,16 +2,9 @@
   "models": [],
   "products": [
     {
-      "title": "MAI Transcribe 2.5",
-      "summary": "\n            Speech-to-text for 65 languages at $0.10 per audio hour\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Otari by Mozilla AI",
-      "summary": "\n            Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "title": "Google Search Console AI Insights",
+      "summary": "\n            Track your website's visibility in Google AI Search\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/google",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -23,49 +16,42 @@
       "time": "今日"
     },
     {
-      "title": "Google Search Console AI Insights",
-      "summary": "\n            Track your website's visibility in Google AI Search\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/google",
+      "title": "Otari by Mozilla AI",
+      "summary": "\n            Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Trotta Mail",
-      "summary": "\n            Email for AI agents, screened before they read it\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/trotta",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Chui: AI Meeting Notes",
-      "summary": "\n            Meeting notes, plus scripts, live help and a voice keyboard\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Waku Agent",
-      "summary": "\n            Say it once on your phone, and every AI agent remembers\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/waku-one",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Wiro AI",
-      "summary": "\n            AI agents with their own computer do the work you outsource\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/wiro-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "MAI Realtime 1",
-      "summary": "\n            Microsoft's first speech-to-speech model, from $0.01/min\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "title": "MAI Transcribe 2.5",
+      "summary": "\n            Speech-to-text for 65 languages at $0.10 per audio hour\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/mai-image-2-3",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
@@ -114,78 +100,50 @@
       "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 98\n# Comments: 35",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 6\n# Comments: 0",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
-      "time": "Sat, 05 Dec 2026 01:56:13 +0000"
+      "time": "Sun, 06 Dec 2026 02:30:00 +0000"
     },
     {
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\nComments URL: https://news.ycombinator.com/item?id=50769076\nPoints: 94\n# Comments: 21",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\nComments URL: https://news.ycombinator.com/item?id=50780151\nPoints: 6\n# Comments: 1",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
       "source": "Hacker News",
-      "time": "Sat, 05 Dec 2026 01:08:51 +0000"
+      "time": "Sun, 06 Dec 2026 02:04:16 +0000"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 296\n# Comments: 126",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "The bitter lesson for agent memory",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 150\n# Comments: 46",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "Hacker News",
-      "time": "Sat, 05 Dec 2026 00:32:42 +0000"
+      "time": "Sun, 06 Dec 2026 00:06:28 +0000"
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "https://archive.ph/vNsW4\n\nComments URL: https://news.ycombinator.com/item?id=50767519\nPoints: 110\n# Comments: 15",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/\nComments URL: https://news.ycombinator.com/item?id=50779417\nPoints: 19\n# Comments: 12",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 22:01:24 +0000"
+      "time": "Sun, 06 Dec 2026 00:06:27 +0000"
     },
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64\nComments URL: https://news.ycombinator.com/item?id=50765708\nPoints: 110\n# Comments: 41",
-      "url": "https://github.com/needlestack/lest-c64",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone\nComments URL: https://news.ycombinator.com/item?id=50778976\nPoints: 56\n# Comments: 12",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 19:33:25 +0000"
+      "time": "Sat, 05 Dec 2026 23:13:03 +0000"
     },
     {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\nComments URL: https://news.ycombinator.com/item?id=50765700\nPoints: 154\n# Comments: 72",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals\nComments URL: https://news.ycombinator.com/item?id=50777628\nPoints: 310\n# Comments: 210",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 19:32:35 +0000"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 324\n# Comments: 186",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "time": "Fri, 04 Dec 2026 18:03:19 +0000"
+      "time": "Sat, 05 Dec 2026 20:43:01 +0000"
     }
   ],
   "paper": [
