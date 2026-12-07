@@ -1,36 +1,28 @@
 {
   "models": [],
-  "products": [
-    {
-      "title": "Google Search Console AI Insights",
-      "summary": "\n            Track your website's visibility in Google AI Search\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "AI Mobile Testing",
-      "summary": "\n            QA agents test and verify your app before every release\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Otari by Mozilla AI",
-      "summary": "\n            Every model and tool your agents need\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "MAI Transcribe 2.5",
-      "summary": "\n            Speech-to-text for 65 languages at $0.10 per audio hour\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "source": "Product Hunt",
-      "time": "今日"
-    }
-  ],
+  "products": [],
   "biz": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -72,134 +64,106 @@
       "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\nComments URL: https://news.ycombinator.com/item?id=50780294\nPoints: 6\n# Comments: 0",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents\nComments URL: https://news.ycombinator.com/item?id=50790538\nPoints: 19\n# Comments: 3",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 02:30:00 +0000"
+      "time": "Mon, 07 Dec 2026 03:10:45 +0000"
     },
     {
-      "title": "Six Experts on Reclaiming AI for the Public Good",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\nComments URL: https://news.ycombinator.com/item?id=50780151\nPoints: 6\n# Comments: 1",
-      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\nComments URL: https://news.ycombinator.com/item?id=50788769\nPoints: 211\n# Comments: 51",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 02:04:16 +0000"
+      "time": "Sun, 06 Dec 2026 22:53:09 +0000"
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 150\n# Comments: 46",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion\nComments URL: https://news.ycombinator.com/item?id=50787943\nPoints: 95\n# Comments: 29",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 00:06:28 +0000"
+      "time": "Sun, 06 Dec 2026 21:26:22 +0000"
     },
     {
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/\nComments URL: https://news.ycombinator.com/item?id=50779417\nPoints: 19\n# Comments: 12",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nComments URL: https://news.ycombinator.com/item?id=50787397\nPoints: 198\n# Comments: 187",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 00:06:27 +0000"
+      "time": "Sun, 06 Dec 2026 20:29:13 +0000"
     },
     {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone\nComments URL: https://news.ycombinator.com/item?id=50778976\nPoints: 56\n# Comments: 12",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "title": "Learnings from running an LLM honeypot network",
+      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network\nComments URL: https://news.ycombinator.com/item?id=50787125\nPoints: 84\n# Comments: 13",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
       "source": "Hacker News",
-      "time": "Sat, 05 Dec 2026 23:13:03 +0000"
+      "time": "Sun, 06 Dec 2026 20:02:17 +0000"
     },
     {
-      "title": "Anthropic is not living up to its ideals",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals\nComments URL: https://news.ycombinator.com/item?id=50777628\nPoints: 310\n# Comments: 210",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 820\n# Comments: 297",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "Hacker News",
-      "time": "Sat, 05 Dec 2026 20:43:01 +0000"
+      "time": "Sun, 06 Dec 2026 16:04:41 +0000"
     }
   ],
   "paper": [
     {
-      "title": "Agentic Geometric Perception",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ",
-      "url": "http://arxiv.org/abs/2612.06322v1",
+      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+      "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolutio",
+      "url": "http://arxiv.org/abs/2612.07530v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Learning to Learn Experiential Knowledge",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf",
-      "url": "http://arxiv.org/abs/2612.06319v1",
+      "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
+      "summary": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are more accessible, but provide only an approximate description of the geometry and do not fully specify h",
+      "url": "http://arxiv.org/abs/2612.07512v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level",
-      "url": "http://arxiv.org/abs/2612.06318v1",
+      "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+      "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$. A dependency graph binds variable identity and computation order, each node stor",
+      "url": "http://arxiv.org/abs/2612.07510v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin",
-      "url": "http://arxiv.org/abs/2612.06312v1",
+      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+      "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), whi",
+      "url": "http://arxiv.org/abs/2612.07503v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap",
-      "url": "http://arxiv.org/abs/2612.06311v1",
+      "title": "Three Types of Cost-Aware LLM Routing",
+      "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilitie",
+      "url": "http://arxiv.org/abs/2612.07500v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, ",
-      "url": "http://arxiv.org/abs/2612.06308v1",
+      "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+      "summary": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberates, often rendering its decisions outdated. We introduce JOYTWIN, an as",
+      "url": "http://arxiv.org/abs/2612.07498v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain",
-      "url": "http://arxiv.org/abs/2612.06309v1",
+      "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+      "summary": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized families of partial differential equations (PDEs) that share a common form yet span heterogeneous parameter",
+      "url": "http://arxiv.org/abs/2612.07495v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positiv",
-      "url": "http://arxiv.org/abs/2612.06305v1",
+      "title": "Cumulant Neural Networks",
+      "summary": "Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can provide a proxy for them. For example, CoVariance Neural Networks (VNNs) use the sample covariance ",
+      "url": "http://arxiv.org/abs/2612.07490v1",
       "source": "arXiv",
       "time": "今日"
     }
