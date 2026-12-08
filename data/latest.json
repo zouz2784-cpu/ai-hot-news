@@ -1,169 +1,177 @@
 {
   "models": [],
-  "products": [],
+  "products": [
+    {
+      "title": "Morrow - Company Brain / Company OS",
+      "summary": "\n            One brain for your company's people and AI agents\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Xtensio for Claude and ChatGPT",
+      "summary": "\n            AI researches, writes, designs. Team edits. Client says yes.\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/xtensio",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "JetBrains Air in IDEs",
+      "summary": "\n            Use your agents. Keep your IDE.\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/jetbrains",
+      "source": "Product Hunt",
+      "time": "今日"
+    }
+  ],
   "biz": [
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents\nComments URL: https://news.ycombinator.com/item?id=50790538\nPoints: 19\n# Comments: 3",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593\nComments URL: https://news.ycombinator.com/item?id=50805124\nPoints: 0\n# Comments: 0",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
       "source": "Hacker News",
-      "time": "Mon, 07 Dec 2026 03:10:45 +0000"
+      "time": "Tue, 08 Dec 2026 07:00:38 +0000"
     },
     {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495\nComments URL: https://news.ycombinator.com/item?id=50788769\nPoints: 211\n# Comments: 51",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "summary": "Article URL: https://zhoujingyu.com/nedo/\nComments URL: https://news.ycombinator.com/item?id=50803387\nPoints: 92\n# Comments: 11",
+      "url": "https://zhoujingyu.com/nedo/",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 22:53:09 +0000"
+      "time": "Tue, 08 Dec 2026 02:03:23 +0000"
     },
     {
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion\nComments URL: https://news.ycombinator.com/item?id=50787943\nPoints: 95\n# Comments: 29",
-      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "summary": "Hi HN! I'm Thomas.I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own p",
+      "url": "https://getfrostbyte.dev/?via=hn",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 21:26:22 +0000"
+      "time": "Mon, 07 Dec 2026 23:38:36 +0000"
     },
     {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nComments URL: https://news.ycombinator.com/item?id=50787397\nPoints: 198\n# Comments: 187",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.I think the user's domain knowledge and the model's ability almost fully determine the q",
+      "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 20:29:13 +0000"
-    },
-    {
-      "title": "Learnings from running an LLM honeypot network",
-      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network\nComments URL: https://news.ycombinator.com/item?id=50787125\nPoints: 84\n# Comments: 13",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 20:02:17 +0000"
-    },
-    {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en\nComments URL: https://news.ycombinator.com/item?id=50784883\nPoints: 820\n# Comments: 297",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "source": "Hacker News",
-      "time": "Sun, 06 Dec 2026 16:04:41 +0000"
+      "time": "Mon, 07 Dec 2026 15:39:06 +0000"
     }
   ],
   "paper": [
     {
-      "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
-      "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolutio",
-      "url": "http://arxiv.org/abs/2612.07530v1",
+      "title": "LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams",
+      "summary": "Standard autoregressive language models bind memory, reasoning, and speech inside a single residual stream terminated by final layer normalization. In this paper we show that hallucination is not a memory-storage defect: even with 100%-accurate associative memory, confabulation is manufactured by si",
+      "url": "http://arxiv.org/abs/2612.11563v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
-      "summary": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are more accessible, but provide only an approximate description of the geometry and do not fully specify h",
-      "url": "http://arxiv.org/abs/2612.07512v1",
+      "title": "AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations",
+      "summary": "AI use is among the fastest-growing categories of technology expenditure, and providers have increasingly imposed token budgets and usage limits on users. How users experience, work around, and want to be informed about limits remains understudied. Through a survey of frequent AI users (N = 953), we",
+      "url": "http://arxiv.org/abs/2612.11559v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
-      "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$. A dependency graph binds variable identity and computation order, each node stor",
-      "url": "http://arxiv.org/abs/2612.07510v1",
+      "title": "Keeping Safety Monitors When the Model Changes",
+      "summary": "Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying, which makes them a practical runtime def",
+      "url": "http://arxiv.org/abs/2612.11554v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
-      "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), whi",
-      "url": "http://arxiv.org/abs/2612.07503v1",
+      "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
+      "summary": "From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences while competing for limited resources. Their success depends not only on how well agents coordinate, but also on the alternatives they generate before coordination begins. Poor alter",
+      "url": "http://arxiv.org/abs/2612.11549v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Three Types of Cost-Aware LLM Routing",
-      "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilitie",
-      "url": "http://arxiv.org/abs/2612.07500v1",
+      "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+      "summary": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions. This often inv",
+      "url": "http://arxiv.org/abs/2612.11547v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
-      "summary": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberates, often rendering its decisions outdated. We introduce JOYTWIN, an as",
-      "url": "http://arxiv.org/abs/2612.07498v1",
+      "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
+      "summary": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffus",
+      "url": "http://arxiv.org/abs/2612.11542v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
-      "summary": "Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized families of partial differential equations (PDEs) that share a common form yet span heterogeneous parameter",
-      "url": "http://arxiv.org/abs/2612.07495v1",
+      "title": "A Transformer that estimates the throughput of serial production lines from the processing-time distribution of each station",
+      "summary": "Designing a serial production line can require throughput estimates for thousands of configurations, each needing its own simulation. Decomposition methods, which approximate the line by a chain of two-machine lines, are faster, but each is derived for a given blocking rule and failure model. We tra",
+      "url": "http://arxiv.org/abs/2612.11536v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Cumulant Neural Networks",
-      "summary": "Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can provide a proxy for them. For example, CoVariance Neural Networks (VNNs) use the sample covariance ",
-      "url": "http://arxiv.org/abs/2612.07490v1",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding",
+      "url": "http://arxiv.org/abs/2612.11533v1",
       "source": "arXiv",
       "time": "今日"
     }
