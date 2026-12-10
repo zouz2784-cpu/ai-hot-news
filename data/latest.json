@@ -2,218 +2,232 @@
   "models": [],
   "products": [
     {
-      "title": "Trigger.dev: Agent observability",
-      "summary": "\n            See why your AI agent runs fail, then fix and replay them\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/trigger-dev",
+      "title": "Smooth AI",
+      "summary": "\n            Real-time AI for global professionals\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/smooth-ai-2",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Evals by Agnost AI",
-      "summary": "\n            Self-maintaining evals for your AI agents\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/agnost-ai",
+      "title": "AI Search Console by Writesonic",
+      "summary": "\n            Search Console for ChatGPT: from mention to conversion\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/writesonic-2",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "ProhostAI",
-      "summary": "\n            Chat with AI agents & people in group chats, channels + DMs\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/prohostai",
+      "title": "Dotmail by OpenAI",
+      "summary": "\n            Give your ChatGPT agent its own email address\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/openai",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Suncly for Agent Tool Assurance",
-      "summary": "\n            Verify how your MCP tools actually behave\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/suncly",
+      "title": "AI Race 2026",
+      "summary": "\n            Relive AI evolving in 2026 & call the winner for 2027\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/arena-5",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "paidpost",
-      "summary": "\n            Sponsored posts on X from real creators\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/paidpost",
+      "title": "camelRun by camelAI",
+      "summary": "\n            Spin up reliable AI agents fast. Any model. $0 when idle.\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Switch AI",
+      "summary": "\n            Your AI agents are now teammates in Slack or Teams\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "AirAss",
+      "summary": "\n            An AI in your AirPods that whispers the answer mid-call\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/airass",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
     {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
-      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Roblox brings its AI game-creation tool Build to the US",
-      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
       "source": "TechCrunch",
       "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "summary": "Article URL: https://www.anthropic.com/legal/aup\nComments URL: https://news.ycombinator.com/item?id=50819079\nPoints: 9\n# Comments: 5",
-      "url": "https://www.anthropic.com/legal/aup",
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "summary": "The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my experience. Where are all the positive cases of productivity improving, things getting cheaper etc?\n\nComments URL: https://news.ycombin",
+      "url": "https://news.ycombinator.com/item?id=50835699",
       "source": "Hacker News",
-      "time": "Wed, 09 Dec 2026 06:18:25 +0000"
+      "time": "Thu, 10 Dec 2026 09:25:20 +0000"
     },
     {
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "summary": "Article URL: https://daemonless.io/\nComments URL: https://news.ycombinator.com/item?id=50818260\nPoints: 31\n# Comments: 1",
-      "url": "https://daemonless.io/",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/\nComments URL: https://news.ycombinator.com/item?id=50835309\nPoints: 21\n# Comments: 3",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
       "source": "Hacker News",
-      "time": "Wed, 09 Dec 2026 04:05:02 +0000"
+      "time": "Thu, 10 Dec 2026 08:34:00 +0000"
     },
     {
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/\nComments URL: https://news.ycombinator.com/item?id=50814250\nPoints: 149\n# Comments: 46",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\nComments URL: https://news.ycombinator.com/item?id=50833479\nPoints: 345\n# Comments: 243",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "source": "Hacker News",
-      "time": "Tue, 08 Dec 2026 20:39:37 +0000"
+      "time": "Thu, 10 Dec 2026 04:24:35 +0000"
     },
     {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html\nComments URL: https://news.ycombinator.com/item?id=50813672\nPoints: 309\n# Comments: 118",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "summary": "Article URL: https://github.com/facebookresearch/universal-brain\nComments URL: https://news.ycombinator.com/item?id=50832741\nPoints: 239\n# Comments: 131",
+      "url": "https://github.com/facebookresearch/universal-brain",
       "source": "Hacker News",
-      "time": "Tue, 08 Dec 2026 19:57:30 +0000"
+      "time": "Thu, 10 Dec 2026 02:39:35 +0000"
     },
     {
-      "title": "I am curious about the anti-AI motivations",
-      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907\nComments URL: https://news.ycombinator.com/item?id=50812260\nPoints: 102\n# Comments: 173",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "summary": "Article URL: https://lamag.com/technology/hidden-oil-wells/\nComments URL: https://news.ycombinator.com/item?id=50831582\nPoints: 82\n# Comments: 36",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
       "source": "Hacker News",
-      "time": "Tue, 08 Dec 2026 18:25:27 +0000"
+      "time": "Thu, 10 Dec 2026 00:34:37 +0000"
     },
     {
-      "title": "State of AI, 2026",
-      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026\nComments URL: https://news.ycombinator.com/item?id=50810899\nPoints: 422\n# Comments: 146",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\nComments URL: https://news.ycombinator.com/item?id=50831338\nPoints: 183\n# Comments: 77",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "source": "Hacker News",
-      "time": "Tue, 08 Dec 2026 17:00:16 +0000"
+      "time": "Thu, 10 Dec 2026 00:10:33 +0000"
     },
     {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end\nComments URL: https://news.ycombinator.com/item?id=50809071\nPoints: 814\n# Comments: 550",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/\nComments URL: https://news.ycombinator.com/item?id=50828982\nPoints: 610\n# Comments: 296",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "source": "Hacker News",
-      "time": "Tue, 08 Dec 2026 14:48:53 +0000"
+      "time": "Wed, 09 Dec 2026 21:16:45 +0000"
     }
   ],
   "paper": [
     {
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t",
-      "url": "http://arxiv.org/abs/2612.13684v1",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b",
+      "url": "http://arxiv.org/abs/2612.15491v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a",
-      "url": "http://arxiv.org/abs/2612.13678v1",
+      "title": "On the science of autonomous research and discovery I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent",
+      "url": "http://arxiv.org/abs/2612.15488v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ",
-      "url": "http://arxiv.org/abs/2612.13675v1",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ",
+      "url": "http://arxiv.org/abs/2612.15487v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge",
-      "url": "http://arxiv.org/abs/2612.13673v1",
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard d",
+      "url": "http://arxiv.org/abs/2612.15475v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i",
-      "url": "http://arxiv.org/abs/2612.13667v1",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra",
+      "url": "http://arxiv.org/abs/2612.15470v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer ",
-      "url": "http://arxiv.org/abs/2612.13660v1",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount o",
+      "url": "http://arxiv.org/abs/2612.15467v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, p",
-      "url": "http://arxiv.org/abs/2612.13657v1",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean co",
+      "url": "http://arxiv.org/abs/2612.15466v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
-      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log l",
-      "url": "http://arxiv.org/abs/2612.13650v1",
+      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search en",
+      "url": "http://arxiv.org/abs/2612.15449v1",
       "source": "arXiv",
       "time": "今日"
     }
