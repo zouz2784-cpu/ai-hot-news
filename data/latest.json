@@ -2,6 +2,27 @@
   "models": [],
   "products": [
     {
+      "title": "GPT-6.3 Astra",
+      "summary": "\n            OpenAI's new flagship that sees, hears and works for hours\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Amazon Trainium3SR",
+      "summary": "\n            AWS's two-chip inference system for faster token output\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Tabifai",
+      "summary": "\n            AI builds and repairs your web scrapers\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/tabifai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "Brandfetch for ChatGPT",
       "summary": "\n            Real logos, colors, and fonts of 50M+ brands, in ChatGPT\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/brandfetch",
@@ -14,44 +35,37 @@
       "url": "https://www.producthunt.com/products/altertable",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "Dotmail by OpenAI",
-      "summary": "\n            Give your ChatGPT agent its own email address\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "AI Search Console by Writesonic",
-      "summary": "\n            Search Console for ChatGPT: from mention to conversion\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/writesonic-2",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Smooth AI",
-      "summary": "\n            Real-time AI for global professionals\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/smooth-ai-2",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "AI Race 2026",
-      "summary": "\n            Relive AI evolving in 2026 & call the winner for 2027\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/arena-5",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "camelRun by camelAI",
-      "summary": "\n            Spin up reliable AI agents fast. Any model. $0 when idle.\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
@@ -93,85 +107,57 @@
       "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Allstate’s website is down again, while agents complain of continued outages",
-      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
-      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai\nComments URL: https://news.ycombinator.com/item?id=50849320\nPoints: 161\n# Comments: 75",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b",
+      "url": "https://news.ycombinator.com/item?id=50864361",
       "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 06:19:26 +0000"
+      "time": "Sat, 12 Dec 2026 10:19:00 +0000"
     },
     {
-      "title": "Is your son an open source AI hacker?",
-      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...\n\nComments URL: https://news.ycombinator.com/item?id=50848787\nPoints: 527\n# Comments: 110",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 173\n# Comments: 50",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 05:00:21 +0000"
+      "time": "Sat, 12 Dec 2026 06:09:21 +0000"
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241\nComments URL: https://news.ycombinator.com/item?id=50847856\nPoints: 654\n# Comments: 337",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary": "Article URL: https://eraofai.org/\nComments URL: https://news.ycombinator.com/item?id=50861666\nPoints: 70\n# Comments: 22",
+      "url": "https://eraofai.org/",
       "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 02:39:54 +0000"
+      "time": "Sat, 12 Dec 2026 01:34:36 +0000"
     },
     {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...\n\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 246\n# Comments: 163",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 426\n# Comments: 194",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 01:58:35 +0000"
+      "time": "Fri, 11 Dec 2026 21:12:51 +0000"
     },
     {
-      "title": "Pretraining data can play a large role in misalignment",
-      "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 192\n# Comments: 143",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "GPT-6.3 Astra",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418\n\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 1502\n# Comments: 812",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 01:42:06 +0000"
+      "time": "Fri, 11 Dec 2026 18:57:48 +0000"
     },
     {
-      "title": "Artex: AI autonomous penetration testing system",
-      "summary": "Article URL: https://github.com/BaaRai/ARTEX\nComments URL: https://news.ycombinator.com/item?id=50846892\nPoints: 151\n# Comments: 53",
-      "url": "https://github.com/BaaRai/ARTEX",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "summary": "Article URL: https://arxiv.org/abs/2509.24372\nComments URL: https://news.ycombinator.com/item?id=50855968\nPoints: 211\n# Comments: 40",
+      "url": "https://arxiv.org/abs/2509.24372",
       "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 00:31:36 +0000"
+      "time": "Fri, 11 Dec 2026 17:12:56 +0000"
     },
     {
-      "title": "Grafana introduces open-weight models for Observability",
-      "summary": "Article URL: https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/\nComments URL: https://news.ycombinator.com/item?id=50843120\nPoints: 303\n# Comments: 26",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "title": "Ask HN: Technical books for learning AI?",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 237\n# Comments: 111",
+      "url": "https://news.ycombinator.com/item?id=50854831",
       "source": "Hacker News",
-      "time": "Thu, 10 Dec 2026 19:37:37 +0000"
+      "time": "Fri, 11 Dec 2026 15:57:15 +0000"
     }
   ],
   "paper": [
