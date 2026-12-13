@@ -2,16 +2,37 @@
   "models": [],
   "products": [
     {
-      "title": "GPT-6.3 Astra",
-      "summary": "\n            OpenAI's new flagship that sees, hears and works for hours\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
+      "title": "Matter Mail",
+      "summary": "\n            Swipe through new mail and keep ongoing emails together\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/matter-mail",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Amazon Trainium3SR",
-      "summary": "\n            AWS's two-chip inference system for faster token output\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "title": "Agent+ by Tarrasmart",
+      "summary": "\n            Every missed chat in one inbox, plus tools to sell\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Free AI Mastering",
+      "summary": "\n            AI mastering that runs in your browser – no upload to master\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "ScrubiMail",
+      "summary": "\n            Validate emails, before you send them\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/scrubimail",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "summary": "\n            OpenAI's new flagship that sees, hears and works for hours\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/openai",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -23,21 +44,35 @@
       "time": "今日"
     },
     {
-      "title": "Brandfetch for ChatGPT",
-      "summary": "\n            Real logos, colors, and fonts of 50M+ brands, in ChatGPT\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/brandfetch",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Altertable.ai",
-      "summary": "\n            The agentic platform that puts your company data to work\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/altertable",
+      "title": "Amazon Trainium3SR",
+      "summary": "\n            AWS's two-chip inference system for faster token output\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
@@ -86,80 +121,9 @@
       "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
-  "industry": [
-    {
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "source": "Hacker News",
-      "time": "Sat, 12 Dec 2026 10:19:00 +0000"
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/\nComments URL: https://news.ycombinator.com/item?id=50863065\nPoints: 173\n# Comments: 50",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "Hacker News",
-      "time": "Sat, 12 Dec 2026 06:09:21 +0000"
-    },
-    {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "summary": "Article URL: https://eraofai.org/\nComments URL: https://news.ycombinator.com/item?id=50861666\nPoints: 70\n# Comments: 22",
-      "url": "https://eraofai.org/",
-      "source": "Hacker News",
-      "time": "Sat, 12 Dec 2026 01:34:36 +0000"
-    },
-    {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nComments URL: https://news.ycombinator.com/item?id=50859326\nPoints: 426\n# Comments: 194",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 21:12:51 +0000"
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418\n\nComments URL: https://news.ycombinator.com/item?id=50857431\nPoints: 1502\n# Comments: 812",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 18:57:48 +0000"
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "summary": "Article URL: https://arxiv.org/abs/2509.24372\nComments URL: https://news.ycombinator.com/item?id=50855968\nPoints: 211\n# Comments: 40",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 17:12:56 +0000"
-    },
-    {
-      "title": "Ask HN: Technical books for learning AI?",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!\n\nComments URL: https://news.ycombinator.com/item?id=50854831\nPoints: 237\n# Comments: 111",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "source": "Hacker News",
-      "time": "Fri, 11 Dec 2026 15:57:15 +0000"
-    }
-  ],
+  "industry": [],
   "paper": [
     {
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
