@@ -2,16 +2,9 @@
   "models": [],
   "products": [
     {
-      "title": "Matter Mail",
-      "summary": "\n            Swipe through new mail and keep ongoing emails together\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/matter-mail",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Agent+ by Tarrasmart",
-      "summary": "\n            Every missed chat in one inbox, plus tools to sell\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "title": "Jason AI GTM Harness",
+      "summary": "\n            A GTM team of nine specialists inside your AI agent\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/reply-io",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -23,35 +16,42 @@
       "time": "今日"
     },
     {
+      "title": "Matter Mail",
+      "summary": "\n            Swipe through new mail and keep ongoing emails together\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/matter-mail",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "ScrubiMail",
       "summary": "\n            Validate emails, before you send them\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/scrubimail",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "summary": "\n            OpenAI's new flagship that sees, hears and works for hours\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Tabifai",
-      "summary": "\n            AI builds and repairs your web scrapers\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/tabifai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Amazon Trainium3SR",
-      "summary": "\n            AWS's two-chip inference system for faster token output\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -93,91 +93,92 @@
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "It shouldn’t be this easy to launch an online smear campaign",
-      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
-  "industry": [],
+  "industry": [
+    {
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "summary": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\nComments URL: https://news.ycombinator.com/item?id=50881178\nPoints: 0\n# Comments: 0",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "source": "Hacker News",
+      "time": "Sun, 13 Dec 2026 21:00:31 +0000"
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...https://arstechnica.com/google/2026/11/google-fi-adds-suppor...\n\nComments URL: https://news.ycombinator.com/item?id=50879762\nPoints: 242\n# Comments: 174",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "source": "Hacker News",
+      "time": "Sun, 13 Dec 2026 18:56:23 +0000"
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\nComments URL: https://news.ycombinator.com/item?id=50876782\nPoints: 301\n# Comments: 42",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "Hacker News",
+      "time": "Sun, 13 Dec 2026 14:26:20 +0000"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\nComments URL: https://news.ycombinator.com/item?id=50869724\nPoints: 610\n# Comments: 195",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "time": "Sat, 12 Dec 2026 21:18:38 +0000"
+    }
+  ],
   "paper": [
     {
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re",
-      "url": "http://arxiv.org/abs/2612.17347v1",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ",
+      "url": "http://arxiv.org/abs/2612.19037v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic",
-      "url": "http://arxiv.org/abs/2612.17344v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these",
+      "url": "http://arxiv.org/abs/2612.19034v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers",
-      "url": "http://arxiv.org/abs/2612.17340v1",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanction",
+      "url": "http://arxiv.org/abs/2612.19031v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v",
-      "url": "http://arxiv.org/abs/2612.17336v1",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws o",
+      "url": "http://arxiv.org/abs/2612.19030v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F",
-      "url": "http://arxiv.org/abs/2612.17333v1",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interacti",
+      "url": "http://arxiv.org/abs/2612.19029v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, an",
-      "url": "http://arxiv.org/abs/2612.17326v1",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact ",
+      "url": "http://arxiv.org/abs/2612.19026v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills wh",
-      "url": "http://arxiv.org/abs/2612.17324v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and comput",
+      "url": "http://arxiv.org/abs/2612.19022v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.",
-      "url": "http://arxiv.org/abs/2612.17322v1",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends bot",
+      "url": "http://arxiv.org/abs/2612.19018v1",
       "source": "arXiv",
       "time": "今日"
     }
