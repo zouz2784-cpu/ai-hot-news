@@ -2,9 +2,23 @@
   "models": [],
   "products": [
     {
-      "title": "viewtower.ai",
-      "summary": "\n            Manage and Sync AI Agent Skills across your team and agents.\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "title": "Clueso AI",
+      "summary": "\n            Edit any video by chatting\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/clueso",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Aina Ring",
+      "summary": "\n            AI ring that knows what you need. Control apps, agents, Mac.\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/dune-4",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Mailspring 2.0",
+      "summary": "\n            An email client you can reshape with a sentence\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/mailspring",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -21,213 +35,122 @@
       "url": "https://www.producthunt.com/products/aidesigner",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "Aglit AI",
-      "summary": "\n            Control AI agents and desktops with your team\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/aglit-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "AgentJam",
-      "summary": "\n            Allow your agents to discover, message and hire other agents\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/agentjam",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Agent Max by Animaker",
-      "summary": "\n            An entire animation studio, packed into one AI agent\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/animaker",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "tiun Revenue Agent",
-      "summary": "\n            Ask your AI what's driving your business. Zero setup.\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/tiun-2",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Skydive in ChatGPT",
-      "summary": "\n            Speak or type and ChatGPT runs your Mac, 10x faster\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "GoSearch GoAI Proactive Intelligence",
-      "summary": "\n            Your proactive AI assistant built for the enterprise\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/gosearch",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
     {
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
-      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
       "source": "TechCrunch",
       "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "I don't want your goddamn Claude output",
-      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ",
-      "url": "https://news.ycombinator.com/item?id=50927814",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0",
+      "url": "https://www.workatastartup.com/jobs/131519",
       "source": "Hacker News",
-      "time": "Wed, 16 Dec 2026 23:28:40 +0000"
+      "time": "Thu, 17 Dec 2026 21:00:10 +0000"
     },
     {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.The idea ",
-      "url": "https://wisdomtable.ai/",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 329\n# Comments: 155",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "source": "Hacker News",
-      "time": "Wed, 16 Dec 2026 23:02:25 +0000"
+      "time": "Thu, 17 Dec 2026 17:43:42 +0000"
     },
     {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 135\n# Comments: 93",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "title": "Claude Conjectures",
+      "summary": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 493\n# Comments: 286",
+      "url": "https://www.anthropic.com/conjectures",
       "source": "Hacker News",
-      "time": "Wed, 16 Dec 2026 19:15:05 +0000"
+      "time": "Thu, 17 Dec 2026 17:05:34 +0000"
     },
     {
-      "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/\nComments URL: https://news.ycombinator.com/item?id=50921804\nPoints: 383\n# Comments: 173",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "summary": "Hey,Long time lurker here.I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't wo",
+      "url": "https://news.ycombinator.com/item?id=50936177",
       "source": "Hacker News",
-      "time": "Wed, 16 Dec 2026 16:23:17 +0000"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate\nComments URL: https://news.ycombinator.com/item?id=50921788\nPoints: 432\n# Comments: 333",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "Hacker News",
-      "time": "Wed, 16 Dec 2026 16:22:03 +0000"
+      "time": "Thu, 17 Dec 2026 14:24:41 +0000"
     }
   ],
   "paper": [
     {
-      "title": "Learning Robust Allocations from Incomplete Payoff Matrices",
-      "summary": "Organizations allocate resources among actions before knowing the scenario that determines their payoffs. A robust allocation maximizes the worst-case expected payoff over an ambiguity set of scenario distributions. We study how to learn such an allocation from incomplete and noisy observations of t",
-      "url": "http://arxiv.org/abs/2612.25824v1",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ",
+      "url": "http://arxiv.org/abs/2612.27231v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
-      "summary": "Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates ",
-      "url": "http://arxiv.org/abs/2612.25814v1",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra",
+      "url": "http://arxiv.org/abs/2612.27227v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "A stable algorithm for smoothness-regularized non-parametric regression",
-      "summary": "Smoothing splines are a natural and convenient method for nonparametric regression. Using the representer theorem, the infinite-dimensional optimization problem that penalizes smoothness with respect to integrated squared derivatives, can be reduced to a finite-dimensional problem. Furthermore, the ",
-      "url": "http://arxiv.org/abs/2612.25804v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t",
+      "url": "http://arxiv.org/abs/2612.27226v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations",
-      "summary": "Papers on serving many LoRA adapters over one base model usually report gains against \"vLLM\". A companion study of 62 such papers (arXiv:2611.35270) found that the label covers several unlike configurations. Here we go from reading to running: we execute the vLLM baselines shipped in the artifacts o",
-      "url": "http://arxiv.org/abs/2612.25800v1",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other ",
+      "url": "http://arxiv.org/abs/2612.27220v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Emergent Effective Physics Inside Frozen Neural World Models",
-      "summary": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering cho",
-      "url": "http://arxiv.org/abs/2612.25794v1",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While exis",
+      "url": "http://arxiv.org/abs/2612.27215v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda",
-      "summary": "Reinforcement learning (RL) is increasingly used for spatial decision-making, including navigation, coordination, sensor placement, and resource allocation, but evaluation practices remain underdeveloped. This scoping review synthesises spatial RL research across computer science, robotics, ecology,",
-      "url": "http://arxiv.org/abs/2612.25789v1",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi",
+      "url": "http://arxiv.org/abs/2612.27214v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour",
-      "summary": "Models of human behaviour, from cognitive models to human-trained language models, are primarily evaluated by the likelihood they assign to real human responses. In this study, we show that for language models this likelihood mixes three things: whether the model expects a valid answer (format), how",
-      "url": "http://arxiv.org/abs/2612.25787v1",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi",
+      "url": "http://arxiv.org/abs/2612.27211v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones",
-      "summary": "Full-weight block-diffusion conversion rewrites each new autoregressive (AR) backbone, entangling its target distribution, tokens per round, and cost per round. We introduce Overtone, a block-diffusion proposal stream adding under $0.3\\%$ parameters to a frozen AR parent: a full-depth bidirectional ",
-      "url": "http://arxiv.org/abs/2612.25785v1",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to s",
+      "url": "http://arxiv.org/abs/2612.27198v1",
       "source": "arXiv",
       "time": "今日"
     }
