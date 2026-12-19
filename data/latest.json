@@ -2,155 +2,141 @@
   "models": [],
   "products": [
     {
-      "title": "Clueso AI",
-      "summary": "\n            Edit any video by chatting\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/clueso",
+      "title": "Inflow AI",
+      "summary": "\n            Bring AI to every text field for context aware output\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/meridian-16",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Aina Ring",
-      "summary": "\n            AI ring that knows what you need. Control apps, agents, Mac.\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/dune-4",
+      "title": "Swytchcode Agent Policies",
+      "summary": "\n            Control how AI agents access and execute APIs\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/swytchcode",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "Mailspring 2.0",
-      "summary": "\n            An email client you can reshape with a sentence\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/mailspring",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Blip AI for Linux",
-      "summary": "\n            Speech-to-text that works in every Linux app\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "AIDesigner Desktop",
-      "summary": "\n            A design canvas your AI agents can work on\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/aidesigner",
+      "title": "Agentcall",
+      "summary": "\n            Your AI agents join meetings and speak 90+ languages\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/agentcall-3",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "time": "今日"
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
       "source": "TechCrunch",
       "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "summary": "Article URL: https://www.workatastartup.com/jobs/131519\nComments URL: https://news.ycombinator.com/item?id=50942629\nPoints: 0\n# Comments: 0",
-      "url": "https://www.workatastartup.com/jobs/131519",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 225\n# Comments: 56",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
-      "time": "Thu, 17 Dec 2026 21:00:10 +0000"
+      "time": "Fri, 18 Dec 2026 23:17:24 +0000"
     },
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak\nComments URL: https://news.ycombinator.com/item?id=50939439\nPoints: 329\n# Comments: 155",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "Anthropic's Rattle Language",
+      "summary": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 577\n# Comments: 358",
+      "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News",
-      "time": "Thu, 17 Dec 2026 17:43:42 +0000"
-    },
-    {
-      "title": "Claude Conjectures",
-      "summary": "Article URL: https://www.anthropic.com/conjectures\nComments URL: https://news.ycombinator.com/item?id=50938868\nPoints: 493\n# Comments: 286",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News",
-      "time": "Thu, 17 Dec 2026 17:05:34 +0000"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary": "Hey,Long time lurker here.I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't wo",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "source": "Hacker News",
-      "time": "Thu, 17 Dec 2026 14:24:41 +0000"
+      "time": "Fri, 18 Dec 2026 16:15:01 +0000"
     }
   ],
   "paper": [
     {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ",
-      "url": "http://arxiv.org/abs/2612.27231v1",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as",
+      "url": "http://arxiv.org/abs/2612.29447v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra",
-      "url": "http://arxiv.org/abs/2612.27227v1",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori",
+      "url": "http://arxiv.org/abs/2612.29444v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t",
-      "url": "http://arxiv.org/abs/2612.27226v1",
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a",
+      "url": "http://arxiv.org/abs/2612.29437v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other ",
-      "url": "http://arxiv.org/abs/2612.27220v1",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihood",
+      "url": "http://arxiv.org/abs/2612.29435v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While exis",
-      "url": "http://arxiv.org/abs/2612.27215v1",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integr",
+      "url": "http://arxiv.org/abs/2612.29429v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi",
-      "url": "http://arxiv.org/abs/2612.27214v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
+      "url": "http://arxiv.org/abs/2612.29424v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi",
-      "url": "http://arxiv.org/abs/2612.27211v1",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-su",
+      "url": "http://arxiv.org/abs/2612.29421v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to s",
-      "url": "http://arxiv.org/abs/2612.27198v1",
+      "title": "Executable annotations of SAE features",
+      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\ti",
+      "url": "http://arxiv.org/abs/2612.29416v1",
       "source": "arXiv",
       "time": "今日"
     }
