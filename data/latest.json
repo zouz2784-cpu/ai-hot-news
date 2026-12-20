@@ -2,6 +2,20 @@
   "models": [],
   "products": [
     {
+      "title": "Agentrail",
+      "summary": "\n            Analytics, Evals & Gateway for AI Agent Users\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Agentcall",
+      "summary": "\n            Your AI agents join meetings and speak 90+ languages\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "Inflow AI",
       "summary": "\n            Bring AI to every text field for context aware output\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/meridian-16",
@@ -14,16 +28,23 @@
       "url": "https://www.producthunt.com/products/swytchcode",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "Agentcall",
-      "summary": "\n            Your AI agents join meetings and speak 90+ languages\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/agentcall-3",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -58,29 +79,78 @@
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 225\n# Comments: 56",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Don't pay Claude API rates",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 357\n# Comments: 183",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
-      "time": "Fri, 18 Dec 2026 23:17:24 +0000"
+      "time": "Sat, 19 Dec 2026 22:47:07 +0000"
     },
     {
-      "title": "Anthropic's Rattle Language",
-      "summary": "Article URL: https://github.com/anthropics/rattle\nComments URL: https://news.ycombinator.com/item?id=50953345\nPoints: 577\n# Comments: 358",
-      "url": "https://github.com/anthropics/rattle",
+      "title": "SSHush – a policy-aware SSH agent",
+      "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 23\n# Comments: 8",
+      "url": "https://sshu.sh/",
       "source": "Hacker News",
-      "time": "Fri, 18 Dec 2026 16:15:01 +0000"
+      "time": "Sat, 19 Dec 2026 22:27:57 +0000"
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/\nComments URL: https://news.ycombinator.com/item?id=50969998\nPoints: 37\n# Comments: 12",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 20:49:45 +0000"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html\nComments URL: https://news.ycombinator.com/item?id=50969462\nPoints: 63\n# Comments: 3",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 20:02:01 +0000"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 67\n# Comments: 8",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 17:41:33 +0000"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1670\n# Comments: 407",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 16:14:51 +0000"
+    },
+    {
+      "title": "Linux in the Land of LLMs [video]",
+      "summary": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c\nComments URL: https://news.ycombinator.com/item?id=50966500\nPoints: 59\n# Comments: 6",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 16:08:32 +0000"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "https://twitter.com/ylecun/status/2134295429923676256\n\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 1998\n# Comments: 705",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 14:06:24 +0000"
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "source": "Hacker News",
+      "time": "Sat, 19 Dec 2026 08:04:59 +0000"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again\nComments URL: https://news.ycombinator.com/item?id=50955613\nPoints: 161\n# Comments: 50",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "Hacker News",
+      "time": "Fri, 18 Dec 2026 18:47:10 +0000"
     }
   ],
   "paper": [
