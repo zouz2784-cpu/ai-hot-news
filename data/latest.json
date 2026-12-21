@@ -21,16 +21,37 @@
       "url": "https://www.producthunt.com/products/meridian-16",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "Swytchcode Agent Policies",
-      "summary": "\n            Control how AI agents access and execute APIs\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/swytchcode",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
@@ -65,92 +86,29 @@
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Don't pay Claude API rates",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 357\n# Comments: 183",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667\nComments URL: https://news.ycombinator.com/item?id=50983734\nPoints: 55\n# Comments: 19",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 22:47:07 +0000"
+      "time": "Mon, 21 Dec 2026 00:50:08 +0000"
     },
     {
-      "title": "SSHush – a policy-aware SSH agent",
-      "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 23\n# Comments: 8",
-      "url": "https://sshu.sh/",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\nComments URL: https://news.ycombinator.com/item?id=50977830\nPoints: 91\n# Comments: 49",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
       "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 22:27:57 +0000"
+      "time": "Sun, 20 Dec 2026 15:23:44 +0000"
     },
     {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/\nComments URL: https://news.ycombinator.com/item?id=50969998\nPoints: 37\n# Comments: 12",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic\nComments URL: https://news.ycombinator.com/item?id=50976255\nPoints: 1393\n# Comments: 602",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 20:49:45 +0000"
-    },
-    {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html\nComments URL: https://news.ycombinator.com/item?id=50969462\nPoints: 63\n# Comments: 3",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 20:02:01 +0000"
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 67\n# Comments: 8",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 17:41:33 +0000"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 1670\n# Comments: 407",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 16:14:51 +0000"
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "summary": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c\nComments URL: https://news.ycombinator.com/item?id=50966500\nPoints: 59\n# Comments: 6",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 16:08:32 +0000"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "https://twitter.com/ylecun/status/2134295429923676256\n\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 1998\n# Comments: 705",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 14:06:24 +0000"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "time": "Sat, 19 Dec 2026 08:04:59 +0000"
-    },
-    {
-      "title": "City Wikis could make the internet kinda fun again",
-      "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again\nComments URL: https://news.ycombinator.com/item?id=50955613\nPoints: 161\n# Comments: 50",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Hacker News",
-      "time": "Fri, 18 Dec 2026 18:47:10 +0000"
+      "time": "Sun, 20 Dec 2026 12:37:23 +0000"
     }
   ],
   "paper": [
