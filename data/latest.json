@@ -2,28 +2,77 @@
   "models": [],
   "products": [
     {
+      "title": "GPT-Ada",
+      "summary": "\n            OpenAI's new frontier model for chips, code and robots\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Gainflow",
+      "summary": "\n            Any web page, as data for your AI agent.\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/gainflow-2",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Tinct AI",
+      "summary": "\n            Same ads, more conversions. Tinct builds the pages.\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/tinct-ai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "T3 Air",
+      "summary": "\n            Free cloud agents for T3 Code\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/t3-air",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "SoterAI",
+      "summary": "\n            Secure RAG, AI agents & workflows. Keep IDE secrets from AI\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/soterai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "AgentWeb",
       "summary": "\n            The action layer for agents across the signed-in web\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/agentweb-3",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "Raycast Agents",
-      "summary": "\n            Run Claude Code and Codex in one Mac app\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/raycast",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Agentrail",
-      "summary": "\n            Analytics, Evals & Gateway for AI Agent Users\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/agentrail-2",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -65,162 +114,106 @@
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 90\n# Comments: 41",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what (the hell) is going on at the labs.Ex:- \"Executives at OpenAI & ",
+      "url": "https://news.ycombinator.com/item?id=51017485",
       "source": "Hacker News",
-      "time": "Tue, 22 Dec 2026 02:18:16 +0000"
+      "time": "Wed, 23 Dec 2026 02:26:06 +0000"
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/\nComments URL: https://news.ycombinator.com/item?id=50999634\nPoints: 149\n# Comments: 34",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sent",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "source": "Hacker News",
-      "time": "Tue, 22 Dec 2026 00:09:39 +0000"
+      "time": "Wed, 23 Dec 2026 00:28:03 +0000"
     },
     {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837\nComments URL: https://news.ycombinator.com/item?id=50999499\nPoints: 191\n# Comments: 50",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "title": "An update on OpenAI's approach to safety cases",
+      "summary": "Article URL: https://openai.com/index/openai-safety-cases-update/\nComments URL: https://news.ycombinator.com/item?id=51015090\nPoints: 55\n# Comments: 14",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
       "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 23:59:00 +0000"
+      "time": "Tue, 22 Dec 2026 22:40:46 +0000"
     },
     {
-      "title": "Apple Container (2025)",
-      "summary": "Article URL: https://github.com/apple/container\nComments URL: https://news.ycombinator.com/item?id=50999318\nPoints: 142\n# Comments: 23",
-      "url": "https://github.com/apple/container",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "summary": "Article URL: https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/\nComments URL: https://news.ycombinator.com/item?id=51012902\nPoints: 96\n# Comments: 11",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
       "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 23:42:42 +0000"
+      "time": "Tue, 22 Dec 2026 20:30:35 +0000"
     },
     {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "summary": "Article URL: https://iacr.org/policy/ai_statement.html\nComments URL: https://news.ycombinator.com/item?id=50998800\nPoints: 53\n# Comments: 11",
-      "url": "https://iacr.org/policy/ai_statement.html",
+      "title": "Anthropic's Crypto-Notes",
+      "summary": "Article URL: https://github.com/anthropics/crypto-notes\nComments URL: https://news.ycombinator.com/item?id=51012335\nPoints: 165\n# Comments: 64",
+      "url": "https://github.com/anthropics/crypto-notes",
       "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 22:56:11 +0000"
+      "time": "Tue, 22 Dec 2026 19:56:29 +0000"
     },
     {
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "summary": "Article URL: https://google.github.io/GNM/\nComments URL: https://news.ycombinator.com/item?id=50997015\nPoints: 79\n# Comments: 13",
-      "url": "https://google.github.io/GNM/",
+      "title": "Google got Gemini back to the frontier",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\nComments URL: https://news.ycombinator.com/item?id=51012173\nPoints: 266\n# Comments: 111",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 20:41:55 +0000"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "Article URL: https://commontraces.org/\nComments URL: https://news.ycombinator.com/item?id=50996047\nPoints: 509\n# Comments: 64",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 19:52:37 +0000"
-    },
-    {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/\nComments URL: https://news.ycombinator.com/item?id=50995231\nPoints: 136\n# Comments: 83",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 19:10:16 +0000"
-    },
-    {
-      "title": "Google Antigravity on Android and iOS",
-      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/\nComments URL: https://news.ycombinator.com/item?id=50994007\nPoints: 398\n# Comments: 140",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 17:48:14 +0000"
-    },
-    {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\nComments URL: https://news.ycombinator.com/item?id=50992330\nPoints: 284\n# Comments: 87",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "source": "Hacker News",
-      "time": "Mon, 21 Dec 2026 15:50:02 +0000"
+      "time": "Tue, 22 Dec 2026 19:47:35 +0000"
     }
   ],
   "paper": [
     {
-      "title": "A Graded Delegation Architecture for Agentic Commerce",
-      "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an archit",
-      "url": "http://arxiv.org/abs/2612.31368v1",
+      "title": "Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+      "summary": "Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effectiveness hinges on choosing appropriate thresholds, a choice complicated by the orders-of-magnitude variation in per-layer weight distributions, gradient scales, and activation spars",
+      "url": "http://arxiv.org/abs/2612.36638v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "How Software Will Get So Reliable With Proof",
-      "summary": "This paper shows how prevalent program proof and testing complement one another to dramatically enhance software. Our theoretical foundations are couched in the terminology of soundness and completeness, with direct counterparts in bug detection precision and recall. Prevalent proof also opens excit",
-      "url": "http://arxiv.org/abs/2612.32531v1",
+      "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+      "summary": "Agents based on large language models can carry out requests across software applications. When similar requests recur, however, the agent may repeatedly plan the same sequence of operations. Previous work has shown that compiling past executions into reusable programs can reduce cost and latency. T",
+      "url": "http://arxiv.org/abs/2612.36633v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
-      "summary": "Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supervised warm start before RL has little to learn from. Group-relative methods such as GRPO learn from reward differences within a group of attempts, so",
-      "url": "http://arxiv.org/abs/2612.32529v1",
+      "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+      "summary": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitual skeptics (users who doubted in earlier events). Compared with the same real users, LLMs given a p",
+      "url": "http://arxiv.org/abs/2612.36631v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
-      "summary": "Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low-bit element representations. While demonstrated to reduce memory and computation cost of DNNs, there is little study on the impact of soft errors o",
-      "url": "http://arxiv.org/abs/2612.32523v1",
+      "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+      "summary": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physical outcomes. Placement and routing provide direct physical feedback, but obtaining it is costly and requires complete mappings, making it difficult to search many coupled cut-cell",
+      "url": "http://arxiv.org/abs/2612.36630v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks",
-      "summary": "Inflation remains one of the main macroeconomic problems in many emerging economies. Argentina is a paradigmatic case, with persistently high inflation over the past two decades and an unresolved debate on its causes. Two views dominate this debate: one regards inflation as an essentially monetary p",
-      "url": "http://arxiv.org/abs/2612.32519v1",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions with",
+      "url": "http://arxiv.org/abs/2612.36623v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants",
-      "summary": "Speech foundation models are often specialized into task-specific descendants before adversarial robustness becomes a deployment requirement. We study post-hoc robustness installation: can robustness learned once at a foundation backbone be installed into an already fine-tuned descendant without dow",
-      "url": "http://arxiv.org/abs/2612.32518v1",
+      "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
+      "summary": "E-graph-based equality saturation has become a standard approach for RTL optimization by expanding the RTL design space via equivalence-preserving rewrites. However, performance estimation remains challenging, as static cost models are inaccurate while synthesis-based evaluation is expensive. In con",
+      "url": "http://arxiv.org/abs/2612.36620v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
-      "summary": "Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview twins, fine-tuned LLMs, ensembles, and persona embeddings such as PPlug. We unify these paradigms by what the simulator holds about each person at req",
-      "url": "http://arxiv.org/abs/2612.32516v1",
+      "title": "TopTree: Generating 3D Tree Models from Aerial Images",
+      "summary": "We present TopTree, a method for the approximate 3D reconstruction of trees from a single top-down RGB image of urban and forest scenes. Recon- structing trees from top-down images is difficult and ill-posed because the upper canopy occludes the trunk and main branches, which existing meth- ods firs",
+      "url": "http://arxiv.org/abs/2612.36617v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Interactive effects of seasonal-demand characteristics on manufacturing systems",
-      "summary": "In this paper, we identify different characteristics of seasonal demands and analyze their impact on manufacturing systems. In particular, we consider a single-stage production facility that has flexibility to adjust its production rates or inventory target levels. Using Markov decision process form",
-      "url": "http://arxiv.org/abs/2612.32512v1",
+      "title": "Piecewise Bernstein Networks: Scalable, Compatible and Universal Learnable Activations",
+      "summary": "Learnable activation functions (like Kolmogorov-Arnold networks KAN, Polynomials, and Rational) increase model expressivity by enabling individual neurons to adapt their non-linear shapes to data. However, three critical obstacles prevent them from replacing fixed activations: a lack of scalability ",
+      "url": "http://arxiv.org/abs/2612.36615v1",
       "source": "arXiv",
       "time": "今日"
     }
