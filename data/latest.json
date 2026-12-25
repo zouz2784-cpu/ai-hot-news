@@ -2,6 +2,27 @@
   "models": [],
   "products": [
     {
+      "title": "Railway Express",
+      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "ChatGPT Dot for Meetings",
+      "summary": "\n            An AI meeting assistant that acts on your next steps\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "PlainReq",
+      "summary": "\n            Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "GentleMail",
       "summary": "\n            Open-source email platform on your Cloudflare account\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/gentlemail",
@@ -16,21 +37,35 @@
       "time": "今日"
     },
     {
-      "title": "Tinct AI",
-      "summary": "\n            Same ads, more conversions. Tinct builds the pages.\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/tinct-ai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "GPT-Ada",
-      "summary": "\n            OpenAI's new frontier model for chips, code and robots\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
+      "title": "SoterAI",
+      "summary": "\n            Secure RAG, AI agents & workflows. Keep IDE secrets from AI\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/soterai",
       "source": "Product Hunt",
       "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -79,113 +114,92 @@
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 254\n# Comments: 153",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\nComments URL: https://news.ycombinator.com/item?id=51043296\nPoints: 178\n# Comments: 50",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
       "source": "Hacker News",
-      "time": "Wed, 23 Dec 2026 23:53:32 +0000"
+      "time": "Thu, 24 Dec 2026 21:58:46 +0000"
     },
     {
-      "title": "Ono-Sendai Model 7",
-      "summary": "Article URL: https://runbeyondreality.com/\nComments URL: https://news.ycombinator.com/item?id=51030392\nPoints: 31\n# Comments: 13",
-      "url": "https://runbeyondreality.com/",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "Article URL: https://calif.io/research/airdrop\nComments URL: https://news.ycombinator.com/item?id=51043148\nPoints: 151\n# Comments: 39",
+      "url": "https://calif.io/research/airdrop",
       "source": "Hacker News",
-      "time": "Wed, 23 Dec 2026 23:06:06 +0000"
+      "time": "Thu, 24 Dec 2026 21:42:31 +0000"
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes\nComments URL: https://news.ycombinator.com/item?id=51028083\nPoints: 123\n# Comments: 64",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 1098\n# Comments: 668",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "Hacker News",
-      "time": "Wed, 23 Dec 2026 19:56:25 +0000"
+      "time": "Thu, 24 Dec 2026 11:33:09 +0000"
     },
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF:  https://rootkit.zone/challenges/Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is.Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in c",
-      "url": "https://news.ycombinator.com/item?id=51027707",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/\nComments URL: https://news.ycombinator.com/item?id=51032936\nPoints: 128\n# Comments: 51",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
       "source": "Hacker News",
-      "time": "Wed, 23 Dec 2026 19:26:21 +0000"
+      "time": "Thu, 24 Dec 2026 03:58:11 +0000"
     }
   ],
   "paper": [
     {
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world ",
-      "url": "http://arxiv.org/abs/2612.38306v1",
+      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+      "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo",
+      "url": "http://arxiv.org/abs/2612.40287v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
-      "summary": "Global convergence analyses of policy gradient methods often rely on uniform Fisher non-degeneracy and strong function approximation assumptions. We show that a widely used combination of these assumptions, when imposed at every parameter, restricts the objective landscape and forces the objective t",
-      "url": "http://arxiv.org/abs/2612.38297v1",
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "summary": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate advers",
+      "url": "http://arxiv.org/abs/2612.40277v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids",
-      "summary": "Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive ",
-      "url": "http://arxiv.org/abs/2612.38293v1",
+      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+      "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. T",
+      "url": "http://arxiv.org/abs/2612.40275v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
-      "summary": "Many legal decisions allocate a limited budget under hard rules: which patents to analyse for freedom to operate, which patents to maintain, which positions to take in a negotiation, which contracts to review in due diligence and which attorneys to staff. A decision is usable only if it satisfies ev",
-      "url": "http://arxiv.org/abs/2612.38286v1",
+      "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
+      "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require nei",
+      "url": "http://arxiv.org/abs/2612.40272v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding",
-      "summary": "Electroencephalography (EEG) decoding remains challenging due to temporal variability and heterogeneous spatial dependencies. Covariance-based methods model EEG signals as symmetric positive definite(SPD) matrices, enabling the exploitation of second-order statistical information. However, existing ",
-      "url": "http://arxiv.org/abs/2612.38277v1",
+      "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
+      "summary": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certi",
+      "url": "http://arxiv.org/abs/2612.40271v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Edit-Path Cache Repair for Long-Context Editing",
-      "summary": "Long-context inference reuses a prefetched key-value (KV) cache, yet the context is often edited after the cache is built. We study edited-cache repair, which updates the cache after an in-place edit so that generation matches full recomputation. Position repair realigns the reused states with their",
-      "url": "http://arxiv.org/abs/2612.38268v1",
+      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+      "summary": "Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environment state and domain policies, while successful completion alone does no",
+      "url": "http://arxiv.org/abs/2612.40269v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Mismatch Reveals Reliability: Robust Multi-View Learning against Test-Time View Noise",
-      "summary": "Multi-view learning enhances predictive performance by integrating complementary information from multiple sources. However, real-world systems may encounter various forms of interference during operation, including view semantic mismatches and view quality degradation, i.e., test-time view noise. L",
-      "url": "http://arxiv.org/abs/2612.38261v1",
+      "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+      "summary": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts ",
+      "url": "http://arxiv.org/abs/2612.40264v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Threshold Kernels: How Discrete Jumps Govern Dense Low-Bit Training",
-      "summary": "A network with binary weights and activations has identical cross-entropy on two datasets at every weight setting. Yet straight-through training drives loss to zero on one, while loss on the other grows at least linearly in cumulative step size over an interval that lengthens with width. Backpropaga",
-      "url": "http://arxiv.org/abs/2612.38260v1",
+      "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning",
+      "summary": "Selecting an optimal transfer path, defined by which intermediate domains to visit and in what order, is crucial yet underexplored in Gradual Domain Adaptation (GDA), as it strongly influences stability, efficiency, and final accuracy. Prior works typically fix both the number and the ordering of do",
+      "url": "http://arxiv.org/abs/2612.40257v1",
       "source": "arXiv",
       "time": "今日"
     }
