@@ -2,16 +2,23 @@
   "models": [],
   "products": [
     {
-      "title": "Railway Express",
-      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/railway-2",
+      "title": "LangChain raven-1",
+      "summary": "\n            Evaluate agent trajectories with answers tied to evidence\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/langchain",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "ChatGPT Dot for Meetings",
-      "summary": "\n            An AI meeting assistant that acts on your next steps\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "summary": "\n            Generate realistic sound for games, videos and animations\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Airgen",
+      "summary": "\n            Self-improving AI agent teams in your own cloud\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/airgen",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -23,28 +30,35 @@
       "time": "今日"
     },
     {
+      "title": "Railway Express",
+      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "ChatGPT Dot for Meetings",
+      "summary": "\n            An AI meeting assistant that acts on your next steps\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "GentleMail",
       "summary": "\n            Open-source email platform on your Cloudflare account\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/gentlemail",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "Browser use Permission Layer for agents",
-      "summary": "\n            De-risk browser use for your agents\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "SoterAI",
-      "summary": "\n            Secure RAG, AI agents & workflows. Keep IDE secrets from AI\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/soterai",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -107,99 +121,127 @@
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\nComments URL: https://news.ycombinator.com/item?id=51043296\nPoints: 178\n# Comments: 50",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 5\n# Comments: 2",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
-      "time": "Thu, 24 Dec 2026 21:58:46 +0000"
+      "time": "Sat, 26 Dec 2026 01:55:21 +0000"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "Article URL: https://calif.io/research/airdrop\nComments URL: https://news.ycombinator.com/item?id=51043148\nPoints: 151\n# Comments: 39",
-      "url": "https://calif.io/research/airdrop",
+      "title": "Bash is the only tool a coding agent needs",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 66\n# Comments: 54",
+      "url": "https://ytimesy.com/blog/bash-only",
       "source": "Hacker News",
-      "time": "Thu, 24 Dec 2026 21:42:31 +0000"
+      "time": "Sat, 26 Dec 2026 00:25:10 +0000"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\nComments URL: https://news.ycombinator.com/item?id=51036170\nPoints: 1098\n# Comments: 668",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Hardening Neural Networks for Space",
+      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 14\n# Comments: 0",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "source": "Hacker News",
-      "time": "Thu, 24 Dec 2026 11:33:09 +0000"
+      "time": "Sat, 26 Dec 2026 00:19:57 +0000"
     },
     {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/\nComments URL: https://news.ycombinator.com/item?id=51032936\nPoints: 128\n# Comments: 51",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "title": "Evil Attractor States in LLMs",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 78\n# Comments: 38",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "source": "Hacker News",
-      "time": "Thu, 24 Dec 2026 03:58:11 +0000"
+      "time": "Fri, 25 Dec 2026 23:17:07 +0000"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 124\n# Comments: 57",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
+      "time": "Fri, 25 Dec 2026 20:26:59 +0000"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 233\n# Comments: 134",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "time": "Fri, 25 Dec 2026 19:58:31 +0000"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "https://www.space.com/space-exploration/international-space-...\n\nComments URL: https://news.ycombinator.com/item?id=51052363\nPoints: 127\n# Comments: 5",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "time": "Fri, 25 Dec 2026 18:32:19 +0000"
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "summary": "Article URL: https://github.com/italianconcerto/roguelm\nComments URL: https://news.ycombinator.com/item?id=51051890\nPoints: 69\n# Comments: 9",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "time": "Fri, 25 Dec 2026 17:48:18 +0000"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 52\n# Comments: 2",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "Hacker News",
+      "time": "Fri, 25 Dec 2026 17:35:19 +0000"
     }
   ],
   "paper": [
     {
-      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-      "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular tempo",
-      "url": "http://arxiv.org/abs/2612.40287v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ",
+      "url": "http://arxiv.org/abs/2612.41455v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Improving Attacks on Agents with Adversarial Decision Support",
-      "summary": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate advers",
-      "url": "http://arxiv.org/abs/2612.40277v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w",
+      "url": "http://arxiv.org/abs/2612.41454v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-      "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. T",
-      "url": "http://arxiv.org/abs/2612.40275v1",
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: ",
+      "url": "http://arxiv.org/abs/2612.41447v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-      "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require nei",
-      "url": "http://arxiv.org/abs/2612.40272v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
+      "url": "http://arxiv.org/abs/2612.41437v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
-      "summary": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certi",
-      "url": "http://arxiv.org/abs/2612.40271v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of suc",
+      "url": "http://arxiv.org/abs/2612.41435v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
-      "summary": "Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environment state and domain policies, while successful completion alone does no",
-      "url": "http://arxiv.org/abs/2612.40269v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
+      "url": "http://arxiv.org/abs/2612.41432v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
-      "summary": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts ",
-      "url": "http://arxiv.org/abs/2612.40264v1",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co",
+      "url": "http://arxiv.org/abs/2612.41428v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning",
-      "summary": "Selecting an optimal transfer path, defined by which intermediate domains to visit and in what order, is crucial yet underexplored in Gradual Domain Adaptation (GDA), as it strongly influences stability, efficiency, and final accuracy. Prior works typically fix both the number and the ordering of do",
-      "url": "http://arxiv.org/abs/2612.40257v1",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate seve",
+      "url": "http://arxiv.org/abs/2612.41423v1",
       "source": "arXiv",
       "time": "今日"
     }
