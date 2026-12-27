@@ -2,6 +2,48 @@
   "models": [],
   "products": [
     {
+      "title": "Google Flow Agent",
+      "summary": "\n            Make a 60-second video with voice and music in one chat\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "GPT-6.2 Cyber",
+      "summary": "\n            OpenAI's security model for exploits, patches and binaries\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "ThinkRail",
+      "summary": "\n            the agentic IDE that gets better every time you use it\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/thinkrail",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Second Brain for AI 4.2",
+      "summary": "\n            One open-source memory for Claude, ChatGPT and Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Figma for ChatGPT",
+      "summary": "\n            Design, spec and hand off to code without leaving ChatGPT\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/figma",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "Airgen",
+      "summary": "\n            Self-improving AI agent teams in your own cloud\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/airgen",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "LangChain raven-1",
       "summary": "\n            Evaluate agent trajectories with answers tied to evidence\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/langchain",
@@ -16,9 +58,9 @@
       "time": "今日"
     },
     {
-      "title": "Airgen",
-      "summary": "\n            Self-improving AI agent teams in your own cloud\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/airgen",
+      "title": "Railway Express",
+      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/railway-2",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -30,28 +72,42 @@
       "time": "今日"
     },
     {
-      "title": "Railway Express",
-      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
       "title": "ChatGPT Dot for Meetings",
       "summary": "\n            An AI meeting assistant that acts on your next steps\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/chatgpt",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "GentleMail",
-      "summary": "\n            Open-source email platform on your Cloudflare account\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/gentlemail",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
@@ -93,99 +149,43 @@
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "summary": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\nComments URL: https://news.ycombinator.com/item?id=51056347\nPoints: 5\n# Comments: 2",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "title": "US bill would require identity checks to download certain AI models",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models\nComments URL: https://news.ycombinator.com/item?id=51068225\nPoints: 87\n# Comments: 30",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 01:55:21 +0000"
+      "time": "Sat, 26 Dec 2026 23:38:35 +0000"
     },
     {
-      "title": "Bash is the only tool a coding agent needs",
-      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 66\n# Comments: 54",
-      "url": "https://ytimesy.com/blog/bash-only",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 146\n# Comments: 74",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 00:25:10 +0000"
+      "time": "Sat, 26 Dec 2026 17:35:31 +0000"
     },
     {
-      "title": "Hardening Neural Networks for Space",
-      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 14\n# Comments: 0",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51062875\nPoints: 795\n# Comments: 334",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 00:19:57 +0000"
+      "time": "Sat, 26 Dec 2026 16:19:19 +0000"
     },
     {
-      "title": "Evil Attractor States in LLMs",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 78\n# Comments: 38",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F\nComments URL: https://news.ycombinator.com/item?id=51058031\nPoints: 185\n# Comments: 197",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "source": "Hacker News",
-      "time": "Fri, 25 Dec 2026 23:17:07 +0000"
+      "time": "Sat, 26 Dec 2026 06:21:09 +0000"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 124\n# Comments: 57",
-      "url": "https://github.com/daedlock/hyperbox",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\nComments URL: https://news.ycombinator.com/item?id=51057952\nPoints: 171\n# Comments: 44",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "source": "Hacker News",
-      "time": "Fri, 25 Dec 2026 20:26:59 +0000"
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 233\n# Comments: 134",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "time": "Fri, 25 Dec 2026 19:58:31 +0000"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "summary": "https://www.space.com/space-exploration/international-space-...\n\nComments URL: https://news.ycombinator.com/item?id=51052363\nPoints: 127\n# Comments: 5",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News",
-      "time": "Fri, 25 Dec 2026 18:32:19 +0000"
-    },
-    {
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "summary": "Article URL: https://github.com/italianconcerto/roguelm\nComments URL: https://news.ycombinator.com/item?id=51051890\nPoints: 69\n# Comments: 9",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "source": "Hacker News",
-      "time": "Fri, 25 Dec 2026 17:48:18 +0000"
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\nComments URL: https://news.ycombinator.com/item?id=51051727\nPoints: 52\n# Comments: 2",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "source": "Hacker News",
-      "time": "Fri, 25 Dec 2026 17:35:19 +0000"
+      "time": "Sat, 26 Dec 2026 06:07:48 +0000"
     }
   ],
   "paper": [
