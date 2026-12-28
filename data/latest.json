@@ -2,9 +2,9 @@
   "models": [],
   "products": [
     {
-      "title": "Google Flow Agent",
-      "summary": "\n            Make a 60-second video with voice and music in one chat\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/google-flow",
+      "title": "Second Brain for AI 4.2",
+      "summary": "\n            One open-source memory for Claude, ChatGPT and Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -16,16 +16,9 @@
       "time": "今日"
     },
     {
-      "title": "ThinkRail",
-      "summary": "\n            the agentic IDE that gets better every time you use it\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/thinkrail",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Second Brain for AI 4.2",
-      "summary": "\n            One open-source memory for Claude, ChatGPT and Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "title": "Google Flow Agent",
+      "summary": "\n            Make a 60-second video with voice and music in one chat\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/google-flow",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -33,6 +26,13 @@
       "title": "Figma for ChatGPT",
       "summary": "\n            Design, spec and hand off to code without leaving ChatGPT\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/figma",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "ThinkRail",
+      "summary": "\n            the agentic IDE that gets better every time you use it\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/thinkrail",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -58,16 +58,16 @@
       "time": "今日"
     },
     {
-      "title": "Railway Express",
-      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/railway-2",
+      "title": "PlainReq",
+      "summary": "\n            Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/plainreq",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "PlainReq",
-      "summary": "\n            Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/plainreq",
+      "title": "Railway Express",
+      "summary": "\n            Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/railway-2",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -80,6 +80,34 @@
     }
   ],
   "biz": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -121,71 +149,50 @@
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "US bill would require identity checks to download certain AI models",
-      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models\nComments URL: https://news.ycombinator.com/item?id=51068225\nPoints: 87\n# Comments: 30",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "summary": "Article URL: https://echo.ls/smb1-ace/\nComments URL: https://news.ycombinator.com/item?id=51079811\nPoints: 20\n# Comments: 7",
+      "url": "https://echo.ls/smb1-ace/",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 23:38:35 +0000"
+      "time": "Mon, 28 Dec 2026 00:21:13 +0000"
     },
     {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 146\n# Comments: 74",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/\nComments URL: https://news.ycombinator.com/item?id=51079804\nPoints: 23\n# Comments: 6",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 17:35:31 +0000"
+      "time": "Mon, 28 Dec 2026 00:19:36 +0000"
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51062875\nPoints: 795\n# Comments: 334",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "summary": "Article URL: https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes\nComments URL: https://news.ycombinator.com/item?id=51079731\nPoints: 56\n# Comments: 13",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 16:19:19 +0000"
+      "time": "Mon, 28 Dec 2026 00:07:54 +0000"
     },
     {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F\nComments URL: https://news.ycombinator.com/item?id=51058031\nPoints: 185\n# Comments: 197",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "title": "AI debt insurance cost surges to record level",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\nComments URL: https://news.ycombinator.com/item?id=51077249\nPoints: 186\n# Comments: 128",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 06:21:09 +0000"
+      "time": "Sun, 27 Dec 2026 19:28:49 +0000"
     },
     {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\nComments URL: https://news.ycombinator.com/item?id=51057952\nPoints: 171\n# Comments: 44",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html\nComments URL: https://news.ycombinator.com/item?id=51074580\nPoints: 224\n# Comments: 106",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "source": "Hacker News",
-      "time": "Sat, 26 Dec 2026 06:07:48 +0000"
+      "time": "Sun, 27 Dec 2026 15:05:27 +0000"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share\nComments URL: https://news.ycombinator.com/item?id=51073598\nPoints: 356\n# Comments: 287",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "time": "Sun, 27 Dec 2026 13:29:24 +0000"
     }
   ],
   "paper": [
