@@ -2,9 +2,9 @@
   "models": [],
   "products": [
     {
-      "title": "AI Engineering from Scratch",
-      "summary": "\n            From neural nets to production AI in 542 free lessons\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "summary": "\n            Open-source AI agent for secure computer automation\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/nvidia",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -16,70 +16,63 @@
       "time": "今日"
     },
     {
+      "title": "AI Engineering from Scratch",
+      "summary": "\n            From neural nets to production AI in 542 free lessons\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
       "title": "AIWriteBook",
       "summary": "\n            Write, edit, format and distribute books in your voice\n          \n          \n            Discussion\n            |\n            Link\n          ",
       "url": "https://www.producthunt.com/products/aiwritebook",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "GPT-6.2 Cyber",
-      "summary": "\n            OpenAI's security model for exploits, patches and binaries\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "ThinkRail",
-      "summary": "\n            the agentic IDE that gets better every time you use it\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/thinkrail",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Google Flow Agent",
-      "summary": "\n            Make a 60-second video with voice and music in one chat\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/google-flow",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Figma for ChatGPT",
-      "summary": "\n            Design, spec and hand off to code without leaving ChatGPT\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/figma",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Second Brain for AI 4.2",
-      "summary": "\n            One open-source memory for Claude, ChatGPT and Cursor\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Sound Generation in ChatGPT and Codex",
-      "summary": "\n            Generate realistic sound for games, videos and animations\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "Airgen",
-      "summary": "\n            Self-improving AI agent teams in your own cloud\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/airgen",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "LangChain raven-1",
-      "summary": "\n            Evaluate agent trajectories with answers tied to evidence\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/langchain",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -107,155 +100,92 @@
       "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "OpenRouter for Uncensored Models",
-      "summary": "Article URL: https://openuncensored.com\nComments URL: https://news.ycombinator.com/item?id=51097527\nPoints: 43\n# Comments: 25",
-      "url": "https://openuncensored.com",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 10\n# Comments: 4",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "source": "Hacker News",
-      "time": "Tue, 29 Dec 2026 01:30:04 +0000"
+      "time": "Wed, 30 Dec 2026 02:47:06 +0000"
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nComments URL: https://news.ycombinator.com/item?id=51097445\nPoints: 142\n# Comments: 122",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "ChatGPT is not your friend",
+      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 94\n# Comments: 93",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "source": "Hacker News",
-      "time": "Tue, 29 Dec 2026 01:18:53 +0000"
+      "time": "Wed, 30 Dec 2026 01:09:28 +0000"
     },
     {
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it.Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a",
-      "url": "https://github.com/facebookresearch/stem-fission",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\nComments URL: https://news.ycombinator.com/item?id=51106023\nPoints: 246\n# Comments: 27",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "source": "Hacker News",
-      "time": "Mon, 28 Dec 2026 21:28:47 +0000"
+      "time": "Tue, 29 Dec 2026 16:30:26 +0000"
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check\nComments URL: https://news.ycombinator.com/item?id=51093851\nPoints: 786\n# Comments: 281",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "Article URL: https://github.com/simeronAI/marlin\nComments URL: https://news.ycombinator.com/item?id=51105330\nPoints: 461\n# Comments: 118",
+      "url": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
-      "time": "Mon, 28 Dec 2026 20:36:56 +0000"
-    },
-    {
-      "title": "Time to DeClaude",
-      "summary": "Article URL: https://de-claude.net/\nComments URL: https://news.ycombinator.com/item?id=51093837\nPoints: 1418\n# Comments: 314",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "time": "Mon, 28 Dec 2026 20:36:07 +0000"
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\nComments URL: https://news.ycombinator.com/item?id=51093501\nPoints: 691\n# Comments: 335",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "time": "Mon, 28 Dec 2026 20:16:25 +0000"
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/\nComments URL: https://news.ycombinator.com/item?id=51092981\nPoints: 360\n# Comments: 113",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "time": "Mon, 28 Dec 2026 19:39:32 +0000"
+      "time": "Tue, 29 Dec 2026 15:45:09 +0000"
     }
   ],
   "paper": [
     {
-      "title": "TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
-      "summary": "Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds, and charges). Reducing the number of steps lowers sampling cost, but each step must then make a large",
-      "url": "http://arxiv.org/abs/2612.43015v1",
+      "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+      "summary": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline. Coupling this architecture with Voronoi meshes, finite-volume discr",
+      "url": "http://arxiv.org/abs/2612.46453v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
-      "summary": "Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction. How such a model s",
-      "url": "http://arxiv.org/abs/2612.43002v1",
+      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+      "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes",
+      "url": "http://arxiv.org/abs/2612.46444v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
-      "summary": "Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory. Compressing thi",
-      "url": "http://arxiv.org/abs/2612.42997v1",
+      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+      "summary": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting because it can express route-level intent at different granularities, from moving between regions to pass",
+      "url": "http://arxiv.org/abs/2612.46439v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Query Limits for Cost Reduction at Fixed Quality",
-      "summary": "We determine how many queries to a black-box policy are needed to lower its cost at fixed quality. Language model routers and cloud schedulers choose actions at changing prices, and the same quality would often cost less if each action were used when cheap. To find this saving, a wrapper around the ",
-      "url": "http://arxiv.org/abs/2612.42993v1",
+      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "summary": "How should the initialization, learning rate, and other hyperparameters of a neural network scale with its width, depth, context length, or batch size? Existing answers have each been derived for a specific architecture, optimizer, and scaling axis, as in $μ$P for width, Depth-$μ$P and CompleteP for",
+      "url": "http://arxiv.org/abs/2612.46437v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-      "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the s",
-      "url": "http://arxiv.org/abs/2612.42984v1",
+      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+      "summary": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their ",
+      "url": "http://arxiv.org/abs/2612.46433v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
-      "summary": "A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the outcome that followed. Because a successful demonstration reaches its goal, all three uses prescribe ",
-      "url": "http://arxiv.org/abs/2612.42983v1",
+      "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
+      "summary": "The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in covering entire Pareto fronts beyond two objectives. However, these results do not necessarily imply d",
+      "url": "http://arxiv.org/abs/2612.46421v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Natural Speech Encodes Early Markers of Cognitive Decline: Evidence from Clinical Conversations",
-      "summary": "Alzheimer's disease and related dementia (ADRD) remain largely undiagnosed, as early cognitive symptoms are rarely captured by structured clinical data. Natural speech offers a sensitive, non-invasive window into cognitive decline that structured clinical data cannot provide. This study validates co",
-      "url": "http://arxiv.org/abs/2612.42978v1",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decis",
+      "url": "http://arxiv.org/abs/2612.46406v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
-      "summary": "Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identities, image geometry and evaluator formats as outputs pass between stages. A high validation score does",
-      "url": "http://arxiv.org/abs/2612.42961v1",
+      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+      "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness o",
+      "url": "http://arxiv.org/abs/2612.46405v1",
       "source": "arXiv",
       "time": "今日"
     }
