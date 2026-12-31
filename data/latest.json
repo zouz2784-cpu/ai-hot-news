@@ -2,16 +2,23 @@
   "models": [],
   "products": [
     {
-      "title": "NVIDIA Open Computer Agent (NOCA)",
-      "summary": "\n            Open-source AI agent for secure computer automation\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/nvidia",
+      "title": "AI USB Hub",
+      "summary": "\n            Let your AI agent reboot one USB device at a time\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
       "source": "Product Hunt",
       "time": "今日"
     },
     {
-      "title": "World Model for Agentic Commerce",
-      "summary": "\n            Stress-test your store checkout with AI agents before launch\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "title": "GitHub Copilot Automations for JetBrains",
+      "summary": "\n            Schedule recurring AI coding tasks in JetBrains IDEs\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "source": "Product Hunt",
+      "time": "今日"
+    },
+    {
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "summary": "\n            Open-source AI agent for secure computer automation\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "url": "https://www.producthunt.com/products/nvidia",
       "source": "Product Hunt",
       "time": "今日"
     },
@@ -31,6 +38,27 @@
     }
   ],
   "biz": [
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -79,113 +107,106 @@
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 10\n# Comments: 4",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 118\n# Comments: 24",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 02:47:06 +0000"
+      "time": "Thu, 31 Dec 2026 01:14:32 +0000"
     },
     {
-      "title": "ChatGPT is not your friend",
-      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 94\n# Comments: 93",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "summary": "Article URL: https://arxiv.org/abs/2612.40127\nComments URL: https://news.ycombinator.com/item?id=51125566\nPoints: 108\n# Comments: 32",
+      "url": "https://arxiv.org/abs/2612.40127",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 01:09:28 +0000"
+      "time": "Wed, 30 Dec 2026 22:34:47 +0000"
     },
     {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\nComments URL: https://news.ycombinator.com/item?id=51106023\nPoints: 246\n# Comments: 27",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\nComments URL: https://news.ycombinator.com/item?id=51125003\nPoints: 154\n# Comments: 92",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
       "source": "Hacker News",
-      "time": "Tue, 29 Dec 2026 16:30:26 +0000"
+      "time": "Wed, 30 Dec 2026 21:55:29 +0000"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "Article URL: https://github.com/simeronAI/marlin\nComments URL: https://news.ycombinator.com/item?id=51105330\nPoints: 461\n# Comments: 118",
-      "url": "https://github.com/simeronAI/marlin",
+      "title": "Ladybird is now available for Windows",
+      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 971\n# Comments: 463",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
-      "time": "Tue, 29 Dec 2026 15:45:09 +0000"
+      "time": "Wed, 30 Dec 2026 16:50:14 +0000"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 795\n# Comments: 171",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "time": "Wed, 30 Dec 2026 16:38:29 +0000"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 427\n# Comments: 135",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "time": "Wed, 30 Dec 2026 16:34:35 +0000"
     }
   ],
   "paper": [
     {
-      "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
-      "summary": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end-to-end differentiable pipeline. Coupling this architecture with Voronoi meshes, finite-volume discr",
-      "url": "http://arxiv.org/abs/2612.46453v1",
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility.",
+      "url": "http://arxiv.org/abs/2612.48312v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
-      "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes",
-      "url": "http://arxiv.org/abs/2612.46444v1",
+      "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+      "summary": "LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across re",
+      "url": "http://arxiv.org/abs/2612.48295v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
-      "summary": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting because it can express route-level intent at different granularities, from moving between regions to pass",
-      "url": "http://arxiv.org/abs/2612.46439v1",
+      "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "summary": "Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance. An efficient agent mus",
+      "url": "http://arxiv.org/abs/2612.48290v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
-      "summary": "How should the initialization, learning rate, and other hyperparameters of a neural network scale with its width, depth, context length, or batch size? Existing answers have each been derived for a specific architecture, optimizer, and scaling axis, as in $μ$P for width, Depth-$μ$P and CompleteP for",
-      "url": "http://arxiv.org/abs/2612.46437v1",
+      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+      "summary": "As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content. Existing approaches to dense video captioning primarily rely on supervised",
+      "url": "http://arxiv.org/abs/2612.48287v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
-      "summary": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their ",
-      "url": "http://arxiv.org/abs/2612.46433v1",
+      "title": "ChemScientistBench: can AI agents work as computational chemists?",
+      "summary": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficien",
+      "url": "http://arxiv.org/abs/2612.48285v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
-      "summary": "The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in covering entire Pareto fronts beyond two objectives. However, these results do not necessarily imply d",
-      "url": "http://arxiv.org/abs/2612.46421v1",
+      "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+      "summary": "Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrati",
+      "url": "http://arxiv.org/abs/2612.48282v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decis",
-      "url": "http://arxiv.org/abs/2612.46406v1",
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "summary": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants ",
+      "url": "http://arxiv.org/abs/2612.48281v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
-      "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness o",
-      "url": "http://arxiv.org/abs/2612.46405v1",
+      "title": "Kill Matching: learning to generate structured data with killed Markov chains",
+      "summary": "Many structured objects can be built one step at a time, e.g. a molecule by adding atoms and bonds. New objects can be generated by a random walk that takes these steps until it is killed, returning its final state. We introduce Kill Matching, a scalable, simulation-free framework for learning such ",
+      "url": "http://arxiv.org/abs/2612.48278v1",
       "source": "arXiv",
       "time": "今日"
     }
