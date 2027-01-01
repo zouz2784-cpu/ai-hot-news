@@ -21,23 +21,37 @@
       "url": "https://www.producthunt.com/products/nvidia",
       "source": "Product Hunt",
       "time": "今日"
-    },
-    {
-      "title": "AI Engineering from Scratch",
-      "summary": "\n            From neural nets to production AI in 542 free lessons\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "source": "Product Hunt",
-      "time": "今日"
-    },
-    {
-      "title": "AIWriteBook",
-      "summary": "\n            Write, edit, format and distribute books in your voice\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "url": "https://www.producthunt.com/products/aiwritebook",
-      "source": "Product Hunt",
-      "time": "今日"
     }
   ],
   "biz": [
+    {
+      "title": "The government squeezes in one more startup stake before 2027",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
+    {
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "source": "TechCrunch",
+      "time": "今日"
+    },
     {
       "title": "Is Kalshi stacked against the little guy?",
       "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
@@ -79,134 +93,106 @@
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "TechCrunch",
       "time": "今日"
-    },
-    {
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "time": "今日"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "time": "今日"
     }
   ],
   "industry": [
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\nComments URL: https://news.ycombinator.com/item?id=51127182\nPoints: 118\n# Comments: 24",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "summary": "Article URL: https://pathguided.com/reports/workhorses\nComments URL: https://news.ycombinator.com/item?id=51141956\nPoints: 20\n# Comments: 2",
+      "url": "https://pathguided.com/reports/workhorses",
       "source": "Hacker News",
-      "time": "Thu, 31 Dec 2026 01:14:32 +0000"
+      "time": "Fri, 01 Jan 2027 02:27:19 +0000"
     },
     {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "summary": "Article URL: https://arxiv.org/abs/2612.40127\nComments URL: https://news.ycombinator.com/item?id=51125566\nPoints: 108\n# Comments: 32",
-      "url": "https://arxiv.org/abs/2612.40127",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling\nComments URL: https://news.ycombinator.com/item?id=51141363\nPoints: 11\n# Comments: 0",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 22:34:47 +0000"
+      "time": "Fri, 01 Jan 2027 01:24:45 +0000"
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\nComments URL: https://news.ycombinator.com/item?id=51125003\nPoints: 154\n# Comments: 92",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "summary": "Article URL: https://opengamemaster.com/\nComments URL: https://news.ycombinator.com/item?id=51141341\nPoints: 19\n# Comments: 11",
+      "url": "https://opengamemaster.com/",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 21:55:29 +0000"
+      "time": "Fri, 01 Jan 2027 01:22:38 +0000"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/\nComments URL: https://news.ycombinator.com/item?id=51120999\nPoints: 971\n# Comments: 463",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "AI isn't out of control. Its CEOs are",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are\nComments URL: https://news.ycombinator.com/item?id=51141318\nPoints: 91\n# Comments: 18",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 16:50:14 +0000"
+      "time": "Fri, 01 Jan 2027 01:20:18 +0000"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "Article URL: https://www.jonathanlhuang.com/llms/\nComments URL: https://news.ycombinator.com/item?id=51120884\nPoints: 795\n# Comments: 171",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 142\n# Comments: 104",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 16:38:29 +0000"
+      "time": "Thu, 31 Dec 2026 22:05:10 +0000"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "Article URL: https://github.com/xraymemory/shrooms.md\nComments URL: https://news.ycombinator.com/item?id=51120843\nPoints: 427\n# Comments: 135",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
+      "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "Hacker News",
-      "time": "Wed, 30 Dec 2026 16:34:35 +0000"
+      "time": "Thu, 31 Dec 2026 22:05:00 +0000"
     }
   ],
   "paper": [
     {
-      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility.",
-      "url": "http://arxiv.org/abs/2612.48312v1",
+      "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+      "summary": "Generative diffusion models typically learn the underlying structure of a target distribution from data, even when substantial prior knowledge about that structure is available. Encoding this knowledge directly in the dynamics can constrain the states a sampler visits, even when the learned score is",
+      "url": "http://arxiv.org/abs/2612.50269v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
-      "summary": "LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across re",
-      "url": "http://arxiv.org/abs/2612.48295v1",
+      "title": "Cross-modal drifting",
+      "summary": "Learning a conditional distribution from paired modalities can be challenging when each source observation has only one observed target. For conditional drifting, using that single paired target as the empirical target specifies a point mass rather than the population-conditional. We introduce cross",
+      "url": "http://arxiv.org/abs/2612.50266v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
-      "summary": "Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance. An efficient agent mus",
-      "url": "http://arxiv.org/abs/2612.48290v1",
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "summary": "A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then ba",
+      "url": "http://arxiv.org/abs/2612.50264v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
-      "summary": "As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content. Existing approaches to dense video captioning primarily rely on supervised",
-      "url": "http://arxiv.org/abs/2612.48287v1",
+      "title": "CHAT: Automated, constrained and hard-label attacks on tabular models",
+      "summary": "Evaluating tabular models' adversarial robustness is particularly challenging, as input perturbations must satisfy domain constraints (i.e., semantic relationships between features) to reflect realistic samples. Most existing attacks rely on manually created constraints which are inherently limited.",
+      "url": "http://arxiv.org/abs/2612.50258v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "ChemScientistBench: can AI agents work as computational chemists?",
-      "summary": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficien",
-      "url": "http://arxiv.org/abs/2612.48285v1",
+      "title": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks",
+      "summary": "A natural question in the approximation of Bayesian networks is which dependencies to retain and which to discard. We study how the structure of the network affects this choice, both in approximating the joint distribution and in predicting a particular variable. In this paper we introduce Bayesian ",
+      "url": "http://arxiv.org/abs/2612.50257v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
-      "summary": "Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrati",
-      "url": "http://arxiv.org/abs/2612.48282v1",
+      "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
+      "summary": "Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Mult",
+      "url": "http://arxiv.org/abs/2612.50256v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
-      "summary": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants ",
-      "url": "http://arxiv.org/abs/2612.48281v1",
+      "title": "ReCarve: Exact Unlearning When Shards Are Carved from the Data",
+      "summary": "Machine unlearning removes the influence of specific training records from a model. Exact unlearning requires the result to equal a model retrained from scratch without them. To avoid full retraining, sharded methods such as SISA split the data into shards, train one model per shard, and retrain onl",
+      "url": "http://arxiv.org/abs/2612.50250v1",
       "source": "arXiv",
       "time": "今日"
     },
     {
-      "title": "Kill Matching: learning to generate structured data with killed Markov chains",
-      "summary": "Many structured objects can be built one step at a time, e.g. a molecule by adding atoms and bonds. New objects can be generated by a random walk that takes these steps until it is killed, returning its final state. We introduce Kill Matching, a scalable, simulation-free framework for learning such ",
-      "url": "http://arxiv.org/abs/2612.48278v1",
+      "title": "Gaussian approximation for covariance-mixture posteriors",
+      "summary": "We study the joint posterior of a regression mean vector under a Gaussian prior with a fixed number of unknown covariance scales. We identify a spectral ratio that determines the accuracy of both posterior moment matching and the Kass--Steffey Gaussian approximation. Its numerator sums squared resid",
+      "url": "http://arxiv.org/abs/2612.50244v1",
       "source": "arXiv",
       "time": "今日"
     }
